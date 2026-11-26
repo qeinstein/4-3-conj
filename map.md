@@ -63,3 +63,11 @@ tour = min(2P + T2 + 4t  [even arm split -> hubs must connect internally],  2P +
 Hub saturation (4t vs 3t) requires the first option to bind, i.e. T - T2 >= 2t, while arm saturation needs T2 = 2L, P = L.
 But T <= 2P (path out and back) and T2 <= T, so T - T2 > 0 forces T2 < 2P: the arm loses exactly what the hub gains.
 Finite paths realise the trade-off exactly (T - T2 = 2L/p) -> classical 1 + 1/(3+2S) family. Dead for all 2-terminal arms.
+
+## Escaping Lemma A: ladder arms (2026-11-26)
+A ladder (rungs x=1, rails x=1/2) has zigzag (odd) cost = L and even cover = 2L when length sits on the RAILS only, i.e. it
+is a "fractional rigid arm". Three ladders between two hubs = 4/3-tight with POSITIVE FRACTIONAL lengths (Lemma A's
+equality case is not the only tight mechanism). Twist idea: hubs = 1/2-matchings of rail-ends; zigzag exit rail depends on
+rung parity, so hub matchings can make the 4L tour patterns fail to close into one tour. Caveat: zero-length hub edges /
+rungs make repairs free (contracting them gives a plain prism), so hub/rung lengths must be positive, which dilutes.
+Small ladders (2,2,3): max 6/5. Long ladders (4..6 rungs) running: search/thick_prism.py.
