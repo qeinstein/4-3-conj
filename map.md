@@ -28,3 +28,14 @@ Let x* be a SEP-optimal vertex for the counterexample cost c (equivalently: any 
 - Prism-gadget reduction: 3 gadgets in the prism give gap -> rho/3. For all gadgets with m <= 10 vertices, rho <= 4 - 2/(m-1)
   (plain path optimal). So a counterexample is NOT a prism whose three arms are small (<=10-vertex) path-LP gadgets.
 - Chain compositions of n<=10 gadgets: limit < 4/3.
+
+## Rigid-arm template model (engine/rigid.py) — key insight 2026-11-26
+- Template = cubic G, perfect matching M of x=1 edges subdivided into very long paths ("rigid arms"),
+  F = G - M a 2-factor with x = 1/2 (or theta/1-theta alternating). Arm cost: len if odd, 2 len if even.
+- Uncovered by literature for n0 >= 14 (VVBM covers excess n0/2 <= 6; CHP covers only short arms).
+- PROOF SKETCH that the model is capped at 4/3 unless connectivity fails: for 3-edge-connected cubic G the all-1/3
+  vector is in the perfect matching polytope; sample PM N, use Odd = Q = E - N (a 2-factor): arms odd w.p. 2/3
+  (expected 4/3 len), F-edges used w.p. 2/3 = 4/3 * 1/2.  Tight whenever Q u M is connected.
+- => Any counterexample in this model needs a CONNECTIVITY DEFECT: tight cuts consisting only of F-edges (>= 4 half
+  edges) that matchings in the 1/3-decomposition swallow entirely, with no cheaper fix.
+- Scans: n0 <= 12 all templates: max exactly 4/3. n0 = 14 running.
