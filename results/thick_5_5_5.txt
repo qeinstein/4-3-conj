@@ -1,0 +1,25 @@
+s=[5, 5, 5] hub1=[(0, 2), (1, 4), (3, 5)] hub2=[(0, 2), (1, 4), (3, 5)]: gap 1.222222 (ub 1.222222) frac-length-share 2.000
+s=[5, 5, 5] hub1=[(0, 2), (1, 4), (3, 5)] hub2=[(0, 2), (1, 5), (3, 4)]: gap 1.222222 (ub 1.222222) frac-length-share 2.000
+s=[5, 5, 5] hub1=[(0, 2), (1, 4), (3, 5)] hub2=[(0, 3), (1, 4), (2, 5)]: gap 1.222222 (ub 1.222222) frac-length-share 2.000
+s=[5, 5, 5] hub1=[(0, 2), (1, 4), (3, 5)] hub2=[(0, 3), (1, 5), (2, 4)]: gap 1.222222 (ub 1.222222) frac-length-share 2.000
+s=[5, 5, 5] hub1=[(0, 2), (1, 4), (3, 5)] hub2=[(0, 4), (1, 2), (3, 5)]: gap 1.222222 (ub 1.222222) frac-length-share 2.000
+s=[5, 5, 5] hub1=[(0, 2), (1, 4), (3, 5)] hub2=[(0, 4), (1, 3), (2, 5)]: gap 1.222222 (ub 1.222222) frac-length-share 2.000
+s=[5, 5, 5] hub1=[(0, 2), (1, 4), (3, 5)] hub2=[(0, 5), (1, 2), (3, 4)]: gap 1.222222 (ub 1.222222) frac-length-share 2.000
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+Traceback (most recent call last):
+  File "/home/fluxx/Workspace/4-3-conj/search/thick_prism.py", line 69, in <module>
+    g, ub, l = rigid.Template(n, E, x, rig).gap(max_iter=300)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fluxx/Workspace/4-3-conj/search/../engine/rigid.py", line 124, in gap
+    cost, o, y = self.min_tour(ln)
+                 ^^^^^^^^^^^^^^^^^
+  File "/home/fluxx/Workspace/4-3-conj/search/../engine/rigid.py", line 90, in min_tour
+    res = milp(c, constraints=LinearConstraint(A.tocsr(), lo, hi), integrality=integrality,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fluxx/.local/lib/python3.11/site-packages/scipy/optimize/_milp.py", line 374, in milp
+    highs_res = _highs_wrapper(c, indptr, indices, data, b_l, b_u,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fluxx/.local/lib/python3.11/site-packages/scipy/optimize/_highspy/_highs_wrapper.py", line 206, in _highs_wrapper
+    run_status = highs.run()
+                 ^^^^^^^^^^^
+MemoryError: std::bad_alloc

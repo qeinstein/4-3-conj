@@ -99,3 +99,14 @@ Format: date — experiment — result — why it died.
   length on single non-rigid edges which tours simply avoid). Exact gadget algebra: out of memory (cut-width too large in Python).
 - Analytic: forbidden-pattern surcharge in a fragment is a few edge-lengths; with lengths concentrated to make it count, the
   metric degenerates and tours avoid those edges. Prior low. Parked (needs C gadget algebra to evaluate properly).
+
+## 2026-11-26 — Ideation round 2 (lit/ideation_2.md; code in search/ideation2/)
+- PROVED: gadgets on edges of ANY bridgeless cubic hub graph (1/2-triangle hubs) <= 4/3 if each gadget satisfies
+  law (2) 2P+T2 <= 4L and law (2') 2P+T <= 4L. Law (2') checked: max exactly 4 over bonndata gadgets n=6..10.
+- 2/3-uniform points dominated by half-integral templates (quasi-convexity) — not a separate route.
+- C1 Petersen-of-gadgets: exactly 4/3 (grammar gadgets), 1.2267 (bonndata m<=9). C2 2/3 on snarks: Petersen 1.10,
+  Blanusa 1.0556. C3 K4 (x=1/3) hubs: 1.0. C4 theta!=1/2 squares: worse than theta=1/2. C5 Petersen of 3-terminal hubs:
+  13/14 exactly 4/3, optimum puts zero length on hubs.
+- Twisted ladder prisms (own): (4,4,5) 1.207, (5,5,5) 1.222, (4,5,6) 1.219 — NOTE rigid MILP may not converge at n0>=30,
+  these are lower bounds. Trend toward 4/3 from below.
+- Remaining loopholes per agent: (a) a 2-terminal piece with 11-16 vertices violating law (2)/(2'); (b) tight 4-cut gluing.
