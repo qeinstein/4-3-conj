@@ -12,6 +12,7 @@ import rigid  # noqa: E402
 from run_bonndata import parse_boyd, iter_vertices  # noqa: E402
 
 path, out, start, step = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
+only_excess = int(sys.argv[5]) if len(sys.argv) > 5 else None
 done = set()
 if os.path.exists(out):
     done = {int(l.split('\t')[0]) for l in open(out)}
@@ -25,6 +26,8 @@ with open(out, 'a') as fo:
         if not rig or len(rig) == len(E):
             continue
         excess = len(E) - n
+        if only_excess is not None and excess != only_excess:
+            continue
         t = rigid.Template(n, E, [float(v) for v in x], rig)
         lb, ub, l = t.gap(max_iter=400)
         fo.write(f"{idx}\t{excess}\t{len(rig)}\t{lb:.9f}\t{ub:.9f}\n")
