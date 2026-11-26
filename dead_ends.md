@@ -86,3 +86,8 @@ Format: date — experiment — result — why it died.
 - Grammar: E (rigid edge) | S(A,B) series | H(A,B) triangle-theta | Q(A,B,C) square-theta. All 17 expressions to depth 2:
   rho = sigma = 4 EXACTLY with LP upper bound 4 (certified). (H-only expressions are triangle points anyway: Boyd–Carr.)
 - Strong evidence 2P + T2 <= 4L is a law for 2-terminal gadgets (it is the conjecture restricted to prisms of gadgets).
+
+## 2026-11-26 — 3-terminal "cycle hub" (terminals at 120 degrees; 3-terminal analogue of the path-TSP 3/2 example)
+- Pattern costs: every pair pattern = 4/3 L, all-even = L. Prism of two such hubs: tight exactly 4/3 at lambda = L/3.
+- But the explicit SEP point needs a 1/2-triangle bypass at each terminal and x=1 arcs: a TRIANGLE POINT (Boyd–Carr <= 4/3),
+  hub length sits on x=1 arcs (Lemma A regime). Not new.

@@ -150,7 +150,7 @@ def sep(cmat, max_iter=500):
     raise RuntimeError("sep did not converge")
 
 
-def gap_of_point(n, E, x, max_iter=2000, tol=1e-9, verbose=False, init_tours=None):
+def gap_of_point(n, E, x, max_iter=2000, tol=1e-9, verbose=False, init_tours=None, init_l=None):
     """Engine A. E: list of edges (u,v) = support of x, x: list of floats.
     Returns (gap, lengths l (normalized l.x=1), list of multigraph rows)."""
     m = len(E)
@@ -170,7 +170,7 @@ def gap_of_point(n, E, x, max_iter=2000, tol=1e-9, verbose=False, init_tours=Non
         return mult
 
     # initial lengths: all equal
-    l = np.ones(m) / x.sum()
+    l = np.ones(m) / x.sum() if init_l is None else np.asarray(init_l, float) / float(np.asarray(init_l) @ x)
     best_lb = 0.0
     for it in range(max_iter):
         d, nxt = closure(n, E, l)
