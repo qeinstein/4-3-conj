@@ -1,0 +1,1 @@
+child 13 k5 (0, 1, 2, 3): n=25 gap 1.000000 ub 1.000000 at-seed None (6.8s)

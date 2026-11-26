@@ -141,3 +141,6 @@ Format: date — experiment — result — why it died.
   x=1 chords + a 1/2-triangle + paths. Gap vs fractional share s: 4/3 - s/6 (prism: 4/3 - s/3). Tours pay 7/6 of LP on its
   fractional part (prism hubs: 1.0). Saved best_instances/hub7_frac_efficient_n14.json. A fractional part paid at >4/3
   would be a counterexample. Pushing: shaped searches with s = 0.6, 0.9.
+- BUG FIXED (rigid.Template.gap min_frac_share): best value counted the infeasible initial point. The "17/14 at share 0.9"
+  was the uniform-length 14-vertex prism (artifact). Re-verified exactly (lb=ub): the 7-cycle hub structure beats the
+  prism at every share (s=0.3: 1.2833 vs 1.2333; s=0.5: 1.25 vs 1.1667; s=0.9: 1.05 vs 1.0333). Shaped runs restarted.

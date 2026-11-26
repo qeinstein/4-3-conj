@@ -118,11 +118,19 @@ class Template:
     def gap(self, max_iter=500, tol=1e-7, verbose=False, init=None, min_frac_share=0.0):
         m = len(self.E)
         ln = np.ones(m) / self.x.sum() if init is None else np.asarray(init, float)
+        fr = np.array([0.0 if i in self.rigid else self.x[i] for i in range(m)])
+        if min_frac_share > 0 and init is None:
+            # feasible start: put exactly the required share on fractional edges, uniformly
+            ar = np.array([self.x[i] if i in self.rigid else 0.0 for i in range(m)])
+            ln = np.where(fr > 0, min_frac_share / max(fr.sum(), 1e-12), (1 - min_frac_share) / max(ar.sum(), 1e-12))
+            if ar.sum() == 0:
+                ln = np.where(fr > 0, 1.0 / fr.sum(), 0.0)
         rows = []
         best, bestl, ub = 0.0, None, np.inf
         for it in range(max_iter):
             cost, o, y = self.min_tour(ln)
-            if cost > best:
+            feasible = (min_frac_share <= 0) or (fr @ ln >= min_frac_share - 1e-7)
+            if feasible and cost > best:
                 best, bestl = cost, ln.copy()
             rows.append(self.row(o, y))
             Rm = np.array(rows)

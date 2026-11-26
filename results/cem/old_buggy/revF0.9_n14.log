@@ -1,0 +1,17 @@
+it 0 best 1.142857 batch-max 1.142857 mean 1.0179 5s
+it 1 best 1.142857 batch-max 1.142857 mean 1.0119 3s
+it 2 best 1.214286 batch-max 1.214286 mean 1.0170 8s
+it 3 best 1.214286 batch-max 1.214286 mean 1.0170 6s
+it 4 best 1.214286 batch-max 1.071429 mean 1.0110 4s
+it 5 best 1.214286 batch-max 1.071429 mean 1.0030 2s
+it 6 best 1.214286 batch-max 1.071429 mean 1.0058 6s
+it 7 best 1.214286 batch-max 1.142857 mean 1.0220 8s
+it 8 best 1.214286 batch-max 1.100000 mean 1.0042 7s
+it 9 best 1.214286 batch-max 1.071429 mean 1.0051 3s
+it 10 best 1.214286 batch-max 1.100000 mean 1.0134 12s
+it 11 best 1.214286 batch-max 1.071429 mean 1.0117 7s
+it 12 best 1.214286 batch-max 1.142857 mean 1.0170 12s
+it 13 best 1.214286 batch-max 1.142857 mean 1.0262 10s
+it 14 best 1.214286 batch-max 1.142857 mean 1.0199 9s
+it 15 best 1.214286 batch-max 1.142857 mean 1.0173 6s
+it 16 best 1.214286 batch-max 1.100000 mean 1.0198 19s

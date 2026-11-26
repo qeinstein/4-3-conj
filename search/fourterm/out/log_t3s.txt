@@ -1,0 +1,2 @@
+child 58 tri2 (0, 1, 2, 3): n=21 gap 1.166667 ub 1.166667 at-seed None (22.5s)
+child 58 tri2 (0, 1, 3, 2): n=21 gap 1.125000 ub 1.125000 at-seed None (9.2s)
