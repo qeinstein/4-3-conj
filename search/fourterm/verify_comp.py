@@ -34,7 +34,7 @@ def is_new(G, reps):
 kids = json.load(open(os.path.join(HERE, "out", "children.json")))
 seeds = {}
 for fn in os.listdir(os.path.join(HERE, "out")):
-    if fn.startswith("seed_") and fn.endswith(".jsonl"):
+    if fn.startswith("seed_") and fn.endswith(".jsonl") and "sub" not in fn:
         for line in open(os.path.join(HERE, "out", fn)):
             r = json.loads(line)
             seeds[r["i"]] = r
@@ -59,7 +59,8 @@ with open(outp, "a") as fo:
             if (i, perm) in done:
                 continue
             t0 = time.time()
-            res = composite_gap(c, kind, perm, seed_l=s["l"] if s else None, seed_b=s["b"] if s else None)
+            res = composite_gap(c, kind, perm, seed_l=s["l"] if s else None, seed_b=s["b"] if s else None,
+                                max_iter=int(os.environ.get("MAXIT", "2000")))
             if not res["ok"]:
                 fo.write(json.dumps(dict(i=i, perm=perm, ok=False, why=res["why"])) + "\n")
                 continue

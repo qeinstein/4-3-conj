@@ -1,2 +1,4 @@
 n=10 it 190: uncertified, rigid gap 1.272727 (ub 1.272727) [feasible 64 cert 63 unc 1]
 n=10 it 617: uncertified, rigid gap 1.285714 (ub 1.285714) [feasible 193 cert 191 unc 2]
+done n=10: feasible 9546, certified 9493, uncertified 53, best 1.2857142857142567
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
