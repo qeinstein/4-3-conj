@@ -51,3 +51,11 @@ Format: date — experiment — result — why it died.
 - Analytic: a K_{4,3} block is traversed by ONE a-b-a-b-a-b-a pass using 2 of its 4 outer edges (two passes need 5 a's).
   So tours ~ Hamiltonian cycle of outer Petersen(+doubled spokes) + O(1) extra block edges for non-Hamiltonicity.
   LP ~ 60w + 10mu per instance; extra O(1)*w => gap 1 + O(1/n). Dead.
+
+## 2026-11-26 — Bipartition inequalities (Boyd–Cunningham 1991), any number of handles (lit/bipartition.md)
+- Agent proof: SEP >= rhs - h via a dual with no handle weight => strength <= 1 + h/(3h+2t) < 4/3 for every tight bipartition.
+  Scans n<=16: max 7/6 (h=2, K_{2,3}), 8/7 (h=3,4). Dead.
+
+## 2026-11-26 — Square points (theta=1/2, Boyd–Sebő class), rigid arms, EXHAUSTIVE k=4 squares (n0=16)
+- 20 isomorphism classes (search/square_enum.py, nauty canonical dedup, stable over 20k extra samples).
+- 19/20 certified <= 4/3 by clean-1/3 certificate; remaining one: exactly 5/4. k=5 running.
