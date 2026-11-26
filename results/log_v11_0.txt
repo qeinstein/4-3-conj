@@ -1,0 +1,7 @@
+[vertices11.txt] idx 0 new best 1.111111111
+[vertices11.txt] idx 2 new best 1.117647059
+[vertices11.txt] idx 6 new best 1.125000000
+[vertices11.txt] idx 14 new best 1.130434783
+[vertices11.txt] idx 30 new best 1.142857143
+[vertices11.txt] idx 50 new best 1.142857143
+[vertices11.txt] idx 192 new best 1.176470588
