@@ -1,0 +1,3 @@
+  prod332_max_1_0 round 0: ratio 1.000000 supp n+0 -> gap(x) 1.000000
+  prod332_max_1_0 round 1: ratio 1.000000 supp n+0 -> gap(x) 1.000000
+  prod332_max_1_1 round 0: ratio 1.000000 supp n+4 -> gap(x) 1.111111

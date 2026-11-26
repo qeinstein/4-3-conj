@@ -1,0 +1,8 @@
+ham3_3 it 2 best 1.014657 t 2s
+diamond3 it 2 best 1.000000 t 8s
+ham3_3 it 5 best 1.044236 t 32s
+ham3_3 it 15 best 1.049410 t 70s
+ham3_3 it 33 best 1.050079 t 225s
+ham3_3 it 34 best 1.050218 t 232s
+ham3_3 it 35 best 1.051356 t 249s
+ham3_3 it 37 best 1.052204 t 277s

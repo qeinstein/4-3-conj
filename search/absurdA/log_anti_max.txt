@@ -1,0 +1,24 @@
+{"gen": "eucl", "k": 0, "mode": "max", "excess": 9, "xvals": [0.5, 1.0], "gap": 1.0649350649450648}
+{"gen": "lp_pts", "k": 1, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "ultra_plus_line", "k": 2, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "two_trees", "k": 3, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "hyper", "k": 4, "mode": "max", "excess": 9, "xvals": [0.5, 1.0], "gap": 1.0518518518518518}
+{"gen": "sphere_geo", "k": 5, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "snowflake", "k": 6, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "clustered", "k": 7, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "nonsp_graph", "k": 8, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "cut_sum", "k": 9, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "eucl", "k": 10, "mode": "max", "excess": 9, "xvals": [0.5, 1.0], "gap": 1.0576923076963085}
+{"gen": "lp_pts", "k": 11, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "ultra_plus_line", "k": 12, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "two_trees", "k": 13, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "hyper", "k": 14, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "sphere_geo", "k": 15, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "snowflake", "k": 16, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "clustered", "k": 17, "mode": "max", "excess": 7, "xvals": [0.5, 1.0], "gap": 1.0857142857442914}
+{"gen": "nonsp_graph", "k": 18, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "cut_sum", "k": 19, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "eucl", "k": 20, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "lp_pts", "k": 21, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "ultra_plus_line", "k": 22, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "two_trees", "k": 23, "mode": "max", "excess": 6, "xvals": [0.5, 1.0], "gap": 1.0882352941176077}

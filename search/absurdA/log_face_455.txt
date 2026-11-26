@@ -1,0 +1,12 @@
+start gap 1.232558 excess 3
+  step 0 probe 0: new vertex excess 5 gap 1.232558
+  step 0 probe 1: new vertex excess 5 gap 1.232558
+  step 0 probe 2: new vertex excess 4 gap 1.232558
+  step 0 probe 3: new vertex excess 4 gap 1.232558
+  step 0 probe 4: new vertex excess 5 gap 1.232558
+  step 0 probe 5: new vertex excess 5 gap 1.232558
+  step 0 probe 6: new vertex excess 5 gap 1.232558
+  step 0 probe 7: new vertex excess 4 gap 1.232558
+  step 0 probe 8: new vertex excess 5 gap 1.232558
+  step 0 probe 9: new vertex excess 5 gap 1.232558
+  step 0 probe 10: new vertex excess 5 gap 1.232558

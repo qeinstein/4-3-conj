@@ -1,0 +1,21 @@
+laakso_of_diamonds it 2 best 1.000000 t 1s
+laakso_of_k4t it 2 best 1.000000 t 4s
+{"name": "laakso_of_k4t_best_s1", "n": 18, "sep": 2.225602569391106, "opt": 2.225602569391106, "ratio": 1.0, "supp": 0, "xvals": [1.0], "polish": 1.0000000000000002, "time": 2.5}
+hyp18 it 2 best 1.000000 t 2s
+/home/fluxx/Workspace/4-3-conj/search/absurdA/families.py:143: RuntimeWarning: overflow encountered in multiply
+  B = X[:, None, 0] * X[None, :, 0] - X[:, None, 1] * X[None, :, 1] - X[:, None, 2] * X[None, :, 2]
+/home/fluxx/Workspace/4-3-conj/search/absurdA/families.py:143: RuntimeWarning: invalid value encountered in subtract
+  B = X[:, None, 0] * X[None, :, 0] - X[:, None, 1] * X[None, :, 1] - X[:, None, 2] * X[None, :, 2]
+hyp18 it 93 best 1.003577 t 82s
+hyp18 it 94 best 1.005996 t 82s
+hyp18 it 101 best 1.008351 t 89s
+hyp18 it 108 best 1.008528 t 95s
+hyp18 it 117 best 1.008615 t 111s
+hyp18 it 118 best 1.008709 t 113s
+hyp18 it 126 best 1.008859 t 121s
+hyp18 it 127 best 1.008909 t 122s
+hyp18 it 130 best 1.008923 t 126s
+hyp18 it 136 best 1.009130 t 134s
+hyp18 it 145 best 1.009178 t 148s
+hyp18 it 146 best 1.009210 t 148s
+{"name": "hyp18_best_s1", "n": 18, "sep": 5.385575222981677, "opt": 5.435178585005817, "ratio": 1.0092104111390867, "supp": 4, "xvals": [0.5, 1.0], "polish": 1.1739130434822622, "time": 61.2}

@@ -157,3 +157,6 @@ Format: date — experiment — result — why it died.
 - 380 distinct children (tight 4-cuts of four 1/2-edges) from n=7..11 vertices. Seed ratio max 9/8; (2r+m)/L max 3.25
   (< 4): double pass always costs <= L. Exact composites (2-copy, doubled triangle, K5 parents, n up to 40): max 13/11.
 - Law 2r + m <= 4 holds with wide margin. Remaining loophole: children |S| >= 9 with all six pair passes ~1.5L.
+
+## 2026-11-27 — Long ladder prisms with twisted (matching) hubs, exact (search/ladder_galg.py, gadget algebra)
+- s=4: 6/5, s=8: 34/27, s=16: 22/17 for every twist tried  =>  gap = 4/3 - 2/(3(s+1)) -> 4/3 from below; twist-independent.
