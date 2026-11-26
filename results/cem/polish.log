@@ -1,0 +1,2 @@
+23:15 results/cem/n18_s1_best.json 74b6b305 :: instance score 1.037037; support |E|=22 (n+4); polished worst-case gap 1.227273 x values: [0.5, 1.0] 
+23:16 results/cem/n18_s2_best.json 803955fb :: instance score 1.032258; support |E|=24 (n+6); polished worst-case gap 1.204082 x values: [0.5, 1.0] 
