@@ -5,3 +5,6 @@
 #332 gap 1.333333 ub 1.333333
 #617 gap 1.333333 ub 1.333333
 #1178 gap 1.333333 ub 1.333333
+#2630 gap 1.333333 ub 1.333333
+best 1.3333333333334274
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

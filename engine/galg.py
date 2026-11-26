@@ -101,7 +101,7 @@ def graph_gadget(net, ln, nv, edges, terms):
                 for i, b in zip(tv[v], bits):
                     par[i] = b
             _put(d, (tuple(par), part), val, coef)
-    return G(nt, d)
+    return prune(G(nt, d))
 
 
 def union(A, B):
@@ -111,7 +111,7 @@ def union(A, B):
         for (pb, qb), (vb, cb) in B.cost.items():
             part = canon(list(qa) + [tuple(i + off for i in g) for g in qb])
             _put(d, (pa + pb, part), va + vb, ca + cb)
-    return G(A.nterm + B.nterm, d)
+    return prune(G(A.nterm + B.nterm, d))
 
 
 def arm(Gd, i, j, p, ln, rigid=True):
@@ -164,8 +164,36 @@ def arm(Gd, i, j, p, ln, rigid=True):
             _put(d, (npar, canon(newg)), val + mv, c2)
     if k == 0:
         return G(0, closed)
-    return G(k, d)
+    return prune(G(k, d))
 
 
 def closed_value(Gd):
     return Gd.cost["closed"]
+
+
+def _coarser(P, Q):
+    """True if partition P is coarser-or-equal than Q (every class of Q inside a class of P)."""
+    where = {}
+    for k, cls in enumerate(P):
+        for t in cls:
+            where[t] = k
+    return all(len({where[t] for t in cls}) == 1 for cls in Q)
+
+
+def prune(Gd):
+    """drop states dominated by a coarser-or-equal partition with the same parities and <= cost."""
+    if Gd.nterm == 0:
+        return Gd
+    by = {}
+    for (par, part), vc in Gd.cost.items():
+        by.setdefault(par, []).append((vc[0], part, vc))
+    d = {}
+    for par, lst in by.items():
+        lst.sort(key=lambda z: (z[0], len(z[1])))
+        kept = []
+        for val, part, vc in lst:
+            if any(kv <= val + 1e-12 and _coarser(kp, part) for kv, kp in kept):
+                continue
+            kept.append((val, part))
+            d[(par, part)] = vc
+    return G(Gd.nterm, d)

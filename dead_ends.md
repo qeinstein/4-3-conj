@@ -29,3 +29,9 @@ Format: date — experiment — result — why it died.
   a spanning tree of length-2 port-cycles) or switches ports (extra arm alpha). Per cluster: tour ~ min(r a+2, r a+1+a),
   LP = r a + 1 -> max (r+2)/(r+1) = 4/3 at r=2 (theta=1/2), alpha=1. Same mechanism as the prism/donut. Dead.
 - Also analytic: theta->0 "2-factor + light edges" contracts to a uniform 2/k point on the cluster graph: no gain.
+
+## 2026-11-26 — Rigid-arm half-integral cubic templates, exhaustive n0 <= 14
+- All non-isomorphic (cubic G, perfect matching M) with x = 1 on M (rigid long arms), 1/2 on G-M:
+  n0=6:3, 8:10, 10:47, 12:330, 14:3184 templates.  Max limit gap = 4/3 EXACTLY at every n0 >= 6; never above.
+- theta-refinement (x re-optimised over SEP for worst lengths) at n0=12: still 4/3.
+- Explained by own lemma (map.md): 1/3-PM decomposition gives 4/3 unless connectivity defects bite; they don't at this size.
