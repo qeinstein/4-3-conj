@@ -66,7 +66,7 @@ with open(outp, "a") as fo:
                     res = dict(ok=False, why=why_)
                 else:
                     init = list(s["l"]) + [max(s["b"], 1e-6)] * (max(orb) + 1 - len(s["l"])) if s else None
-                    g_, ub_, l_ = gap_sym(n_, E_, X_, orb, init=init)
+                    g_, ub_, l_ = gap_sym(n_, E_, X_, orb, init=init, max_iter=int(os.environ.get("MAXIT", "400")))
                     res = dict(ok=True, n=n_, gap=g_, ub=ub_, seed_val=None, l=[float(t) for t in l_], E=E_,
                                x=[str(w) for w in X_])
             else:

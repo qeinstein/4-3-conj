@@ -44,3 +44,10 @@ it 42 best 1.063830 batch-max 1.023256 mean 1.0021 edges~52.7 20s
 it 43 best 1.063830 batch-max 1.038462 mean 0.9708 edges~53.5 20s
 it 44 best 1.063830 batch-max 1.030928 mean 0.9703 edges~53.5 21s
 it 45 best 1.063830 batch-max 1.035294 mean 1.0018 edges~53.9 26s
+it 46 best 1.063830 batch-max 1.032787 mean 1.0030 edges~54.5 29s
+it 47 best 1.063830 batch-max 1.028571 mean 0.9864 edges~54.9 29s
+it 48 best 1.063830 batch-max 1.021277 mean 1.0025 edges~55.1 27s
+it 49 best 1.063830 batch-max 1.027523 mean 1.0014 edges~55.8 28s
+it 50 best 1.063830 batch-max 1.028571 mean 1.0035 edges~55.5 25s
+it 51 best 1.063830 batch-max 1.024390 mean 0.9848 edges~55.9 25s
+it 52 best 1.063830 batch-max 1.025316 mean 1.0015 edges~56.2 27s

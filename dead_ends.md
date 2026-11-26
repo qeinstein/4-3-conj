@@ -137,3 +137,7 @@ Format: date — experiment — result — why it died.
 - Reverse CEM over SEP vertices scored by rigid limit (search/rcem.py): n=14 converges to a 4/3 PLATEAU (hidden prisms).
 - Objective shaping: gap subject to fractional edges carrying >= 30% of LP (rigid.Template.gap(min_frac_share)).
   Prism drops to 1.2333 under this constraint. Shaped searches n=14,16 running (target: beat 1.2333; >4/3 = counterexample).
+- SHAPED SEARCH RESULT (not a dead end): n=14 vertex, n+5 support, half-integral: 7-cycle of 1/2-edges with two internal
+  x=1 chords + a 1/2-triangle + paths. Gap vs fractional share s: 4/3 - s/6 (prism: 4/3 - s/3). Tours pay 7/6 of LP on its
+  fractional part (prism hubs: 1.0). Saved best_instances/hub7_frac_efficient_n14.json. A fractional part paid at >4/3
+  would be a counterexample. Pushing: shaped searches with s = 0.6, 0.9.
