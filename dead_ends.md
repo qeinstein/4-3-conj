@@ -79,3 +79,10 @@ Format: date — experiment — result — why it died.
 - All 41460 non-isomorphic (G, M): 2154 solved directly + rest certificate-first (search/cert_scan.py):
   1855 uncertified solved exactly. Max limit gap over all = 1.333333333 (exactly 4/3). Never above.
 - So: every cubic half-integral rigid template with n0 <= 16 has gap <= 4/3 (n0 = 6..16 exhaustive).
+
+## 2026-11-26 — Grammar of nested 2-terminal gadgets (search/grammar.py, exact via galg)
+- Path-TSP 3/2 example (cycle, s,t antipodal: P=1.5L, T=T2=L) and the plain path (P=L, T2=2L) BOTH lie exactly on
+  2P + T2 = 4L. A gadget above this line (rho > 4) would give a counterexample (prism of 3 copies).
+- Grammar: E (rigid edge) | S(A,B) series | H(A,B) triangle-theta | Q(A,B,C) square-theta. All 17 expressions to depth 2:
+  rho = sigma = 4 EXACTLY with LP upper bound 4 (certified). (H-only expressions are triangle points anyway: Boyd–Carr.)
+- Strong evidence 2P + T2 <= 4L is a law for 2-terminal gadgets (it is the conjecture restricted to prisms of gadgets).
