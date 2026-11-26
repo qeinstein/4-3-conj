@@ -18,8 +18,17 @@
 - Chain composition limit (engine/chain.py chain_gap): n<=10 gadgets, best 16/13. dead end.
 - Prism-gadget rho (engine/chain.py prism_rho, search/rho_scan.py): m<=10, plain path optimal. dead end.
 
+- Rigid-arm templates (engine/rigid.py, search/templates.py, search/rigid_scan.py): n0<=12 all non-iso (G,M)
+  half-integral: max exactly 4/3 (66/330 attain it at n0=12). theta-refinement (rigid.refine) n0=12: max 4/3.
+- Cubic x=2/3 non-Hamiltonian 3-edge-connected n=14,16: max 1.10 (weak).
+
+## Progress log
+- 2026-11-26: gate + engines built; literature done (lit/); every composition tried is capped at exactly 4/3.
+  Best ratio found anywhere: 4/3 (limit, rigid templates) — never exceeded.
+
 ## Next
-- Cubic 3-edge-connected NON-Hamiltonian supports with x=2/3 (map item 8), n>=18, weighted lengths (engine A).
+- n0=14 rigid scan running (results/rigid_t14_*.tsv); n0=16 templates generating (results/templates/t16.txt).
+- Ideation agent -> lit/ideation_1.md.
 - Think: structures with support > n+7 that are not prism-like.
 
 ## Data
