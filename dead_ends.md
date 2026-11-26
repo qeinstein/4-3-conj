@@ -69,3 +69,8 @@ Format: date — experiment — result — why it died.
   This is the equality case of Lemma A (fractional lengths 0 => <= 4/3; defects repaired for free). Not real coexistence.
 - Square sampling: k=6 (20000 samples): 1007 certified, 1 uncertified (5/4). k=8 similar so far.
 - Square sampling k=8 (n0=32, 5000 samples): 3816 certified, 14 uncertified, best 5/4. Dead.
+
+## 2026-11-26 — Defective units as prism arms ("defect amplification")
+- Unit = uncertified template (square donut k=4, 16 vertices) with one arm cut open; 3 copies as the arms of a prism.
+- Non-rigid unit test: rho = 3.375 < 4, sigma = 4 (degenerate). Exact rigid composite (n0=54, search/prism_of_units.py):
+  gap exactly 4/3 — worst lengths collapse to the outer prism (Lemma A equality). Defects never get charged.
