@@ -1,1 +1,25 @@
 n 70 |E| 140 mincut 2.0
+Traceback (most recent call last):
+  File "/home/fluxx/Workspace/4-3-conj/search/meredith.py", line 39, in <module>
+    g, l, rows = core.gap_of_point(n, E, x, max_iter=400, tol=1e-6, verbose=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fluxx/Workspace/4-3-conj/search/../engine/core.py", line 177, in gap_of_point
+    opt, tour = tsp(d)
+                ^^^^^^
+  File "/home/fluxx/Workspace/4-3-conj/search/../engine/core.py", line 54, in tsp
+    v, t, _ = concorde.solve(ci)
+              ^^^^^^^^^^^^^^^^^^
+  File "/home/fluxx/Workspace/4-3-conj/search/../engine/concorde.py", line 23, in solve
+    r = subprocess.run([BIN, "-s", str(seed), "-o", "p.sol", "p.tsp"], cwd=td, capture_output=True,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/subprocess.py", line 1207, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/subprocess.py", line 2060, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.11/subprocess.py", line 1251, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/home/fluxx/Workspace/4-3-conj/engine/concorde_bin', '-s', '1', '-o', 'p.sol', 'p.tsp']' timed out after 3600 seconds

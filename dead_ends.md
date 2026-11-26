@@ -45,3 +45,9 @@ Format: date — experiment — result — why it died.
   domino-parity <= 10/9 (agent proof), ladder ~8/7 (pattern). OPEN: bipartition with >=3 handles, binested, GDP, chain.
 - Bond+triple square design (own, search/bondtri.py): s=6 gives 7/6 for 5 random arrangements. Tour dodges via other patterns.
 - Bond+triple s=12 (n0=48, seed 1): timed out; LP upper bound 1.305 < 4/3, so this instance cannot beat 4/3. Dead.
+
+## 2026-11-26 — Meredith graph (n=70, x=1/2, Petersen outer)
+- Engine A with Concorde: first separation (uniform lengths) exceeded Concorde's 1h limit (massive ties). Not feasible here.
+- Analytic: a K_{4,3} block is traversed by ONE a-b-a-b-a-b-a pass using 2 of its 4 outer edges (two passes need 5 a's).
+  So tours ~ Hamiltonian cycle of outer Petersen(+doubled spokes) + O(1) extra block edges for non-Hamiltonicity.
+  LP ~ 60w + 10mu per instance; extra O(1)*w => gap 1 + O(1/n). Dead.
