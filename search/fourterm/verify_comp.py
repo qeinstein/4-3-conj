@@ -10,7 +10,7 @@ import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from composite import composite_gap, build  # noqa: E402
+from composite import composite_gap, build, orbits_of, gap_sym, check_sep  # noqa: E402
 import networkx as nx
 
 
@@ -41,7 +41,7 @@ for fn in os.listdir(os.path.join(HERE, "out")):
 kind = sys.argv[1]
 idxs = [int(t) for t in sys.argv[2].split(",")]
 lim = int(sys.argv[3]) if len(sys.argv) > 3 else 24
-outp = os.path.join(HERE, "out", f"comp_{kind}.jsonl")
+outp = os.path.join(HERE, "out", f"comp_{kind}{'_sym' if os.environ.get('SYM') else ''}.jsonl")
 done = set()
 if os.path.exists(outp):
     for line in open(outp):
@@ -59,8 +59,19 @@ with open(outp, "a") as fo:
             if (i, perm) in done:
                 continue
             t0 = time.time()
-            res = composite_gap(c, kind, perm, seed_l=s["l"] if s else None, seed_b=s["b"] if s else None,
-                                max_iter=int(os.environ.get("MAXIT", "2000")))
+            if os.environ.get("SYM"):
+                n_, E_, X_, orb = orbits_of(c, kind, perm)
+                ok_, why_ = check_sep(n_, E_, X_)
+                if not ok_:
+                    res = dict(ok=False, why=why_)
+                else:
+                    init = list(s["l"]) + [max(s["b"], 1e-6)] * (max(orb) + 1 - len(s["l"])) if s else None
+                    g_, ub_, l_ = gap_sym(n_, E_, X_, orb, init=init)
+                    res = dict(ok=True, n=n_, gap=g_, ub=ub_, seed_val=None, l=[float(t) for t in l_], E=E_,
+                               x=[str(w) for w in X_])
+            else:
+                res = composite_gap(c, kind, perm, seed_l=s["l"] if s else None, seed_b=s["b"] if s else None,
+                                    max_iter=int(os.environ.get("MAXIT", "2000")))
             if not res["ok"]:
                 fo.write(json.dumps(dict(i=i, perm=perm, ok=False, why=res["why"])) + "\n")
                 continue

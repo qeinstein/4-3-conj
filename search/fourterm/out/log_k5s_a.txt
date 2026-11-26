@@ -1,0 +1,5 @@
+child 107 k5 (0, 1, 2, 3): n=40 gap 1.142857 ub 1.142857 at-seed None (389.1s)
+child 107 k5 (0, 1, 3, 2): n=40 gap 1.142857 ub 1.142857 at-seed None (465.1s)
+child 107 k5 (0, 2, 3, 1): n=40 gap 1.142857 ub 1.142857 at-seed None (1087.4s)
+child 107 k5 (0, 3, 2, 1): n=40 gap 1.142857 ub 1.142857 at-seed None (817.0s)
+child 107 k5: best 1.142857

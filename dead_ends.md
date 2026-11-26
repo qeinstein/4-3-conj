@@ -128,3 +128,5 @@ Format: date — experiment — result — why it died.
   Mechanism: doubled arms release direction, and the 1/3-PM certificate exploits exactly that. Large samples n=9,10 running.
 - ATSP encoding n=9 DONE: 30000 samples, 9268 SEP-feasible, 9198 certified <= 4/3, 70 uncertified, best 9/7.
 - ATSP encoding n=10 DONE: 9546 SEP-feasible, 9493 certified <= 4/3, 53 uncertified, best 9/7. Encoding route dead.
+- Rigid-limit scan n=11 COMPLETE (all vertices with 1-edges): excess 3-6 max 4/3; excess 7 (1996 vertices, uncovered by
+  VVBM) max exactly 4/3 (hidden prisms); excess 8 (1792) max 1.25. => no stretching family of any 11-vertex SEP vertex beats 4/3.

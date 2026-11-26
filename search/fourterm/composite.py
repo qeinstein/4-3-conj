@@ -97,3 +97,75 @@ def lp_ub(E, X, rows):
     res = linprog(np.r_[np.zeros(m), -1.0], A_ub=np.hstack([-R, np.ones((len(R), 1))]), b_ub=np.zeros(len(R)),
                   A_eq=np.r_[x, 0.0][None, :], b_eq=[1.0], bounds=[(0, None)] * m + [(None, None)], method="highs")
     return -res.fun
+
+
+def orbits_of(child, kind, perm):
+    """orbit id per composite edge under the cyclic copy shift (valid for tri2 / k5 builds; pair2: Z2 swap
+    needs perm to be an involution, so pair2 uses per-terminal orbits only as a lower bound):
+    internal edge e of any copy -> orbit e; boundary edges grouped by parent offset class."""
+    n, E, X, typ = build(child, kind, perm)
+    ne = len(child["E"])
+    k, PE = parent_edges(kind, perm)
+    orb = []
+    bi = 0
+    for t in typ:
+        if t[0] == "in":
+            orb.append(t[2])
+        else:
+            i, ti, j, tj = PE[bi]
+            bi += 1
+            d = (j - i) % k
+            if kind == "k5":
+                orb.append(ne + min(d, k - d) - 1)
+            elif kind == "tri2":
+                orb.append(ne + (bi - 1) % 2)
+            else:
+                orb.append(ne + ti)
+    return n, E, X, orb
+
+
+def gap_sym(n, E, X, orb, init=None, max_iter=400, tol=1e-7, verbose=False):
+    """Engine A restricted to orbit-invariant lengths. Equals the true gap when the orbits are those of an
+    automorphism group of (support, x): OPT(l) is concave, so the group average of an optimal l is optimal."""
+    from scipy.optimize import linprog
+    no = max(orb) + 1
+    O = np.zeros((len(E), no))
+    for k, o in enumerate(orb):
+        O[k, o] = 1
+    x = np.array([float(w) for w in X])
+    xo = x @ O
+    lam = np.ones(no) / xo.sum() if init is None else np.asarray(init, float) / (np.asarray(init, float) @ xo)
+    eid = {}
+    for k, (u, v) in enumerate(E):
+        eid[(u, v)] = k
+        eid[(v, u)] = k
+    rows = []
+    best, lbest = 0.0, lam.copy()
+    alpha, ub, ev = 0.5, np.inf, lam
+    for it in range(max_iter):
+        l = O @ ev
+        d, nxt = core.closure(n, E, l)
+        opt, tour = core.tsp(d)
+        mult = np.zeros(len(E))
+        for i in range(n):
+            for (p, q) in core.path_edges(nxt, tour[i], tour[(i + 1) % n]):
+                mult[eid[(p, q)]] += 1
+        rows.append(mult @ O)
+        if opt > best:
+            best, lbest = opt, ev.copy()
+        R = np.array(rows)
+        res = linprog(np.r_[np.zeros(no), -1.0], A_ub=np.hstack([-R, np.ones((len(R), 1))]), b_ub=np.zeros(len(R)),
+                      A_eq=np.r_[xo, 0.0][None, :], b_eq=[1.0], bounds=[(0, None)] * no + [(None, None)],
+                      method="highs")
+        ub = -res.fun
+        lp = res.x[:no]
+        if verbose:
+            print(it, best, ub, flush=True)
+        if ub - best < tol:
+            break
+        if len(rows) > 1 and rows[-1] @ lp >= ub - 1e-9:
+            alpha = min(1.0, alpha * 1.5 + 0.1)
+        else:
+            alpha = max(0.3, alpha * 0.9)
+        ev = alpha * lp + (1 - alpha) * lbest
+    return best, ub, O @ lbest
