@@ -1,0 +1,4 @@
+idx 1 edge (0, 4) law2 3.315789
+idx 1 edge (0, 4) law2p 4.000000
+idx 1 edge (1, 6) law2 3.500000
+idx 109 edge (0, 2) law2 3.600000
