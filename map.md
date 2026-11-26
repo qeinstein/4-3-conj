@@ -51,3 +51,8 @@ Corollary of Boyd–Carr: hubs made of 1/2-triangles never do. Target: square (4
 - k <= 5 squares exhaustive: all certified <= 4/3 except square donuts, gap (4k-6)/(3k-4) < 4/3.
 - Certificate (clean-1/3) proves <= 4/3 for ~all random k=6 templates. A counterexample here must defeat the certificate
   AND be tight — never observed together.
+
+## Sharpened target (2026-11-26)
+Every 4/3-tight instance found in any class has ZERO length on all fractional edges (Lemma A equality case: generalized prisms).
+A counterexample must be tight (>= 4/3) with POSITIVE fractional-edge lengths — never observed. Where fractional edges carry
+length, tours gain on hubs (e.g. 1/2-triangle: tour t vs LP 1.5t), and every design balanced so far loses that gain back.

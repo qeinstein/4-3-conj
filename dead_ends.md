@@ -62,3 +62,9 @@ Format: date — experiment — result — why it died.
 - Square points k=5 (n0=20): 94 classes, 93 certified <= 4/3; the uncertified one = 14/11. The uncertified k=4 (5/4) and k=5 (14/11)
   templates are SQUARE DONUTS: gap (4k-6)/(3k-4) -> 4/3 from below (worst lengths: one matching per square + two arms).
   => In square points (rigid arms), everything is certified or donut-like. Sampling k=6,8 running (expect donuts).
+
+## 2026-11-26 — n0=16 uncertified-but-4/3-tight templates (18+ found)
+- theta-refinement: all stay exactly 4/3.
+- Inspected #2538: hubs = two odd F-cycles (9,7), worst lengths = 1/3 on three arms, ZERO on all fractional edges.
+  This is the equality case of Lemma A (fractional lengths 0 => <= 4/3; defects repaired for free). Not real coexistence.
+- Square sampling: k=6 (20000 samples): 1007 certified, 1 uncertified (5/4). k=8 similar so far.
