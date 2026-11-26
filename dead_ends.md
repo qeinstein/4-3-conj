@@ -112,3 +112,11 @@ Format: date — experiment — result — why it died.
 - Remaining loopholes per agent: (a) a 2-terminal piece with 11-16 vertices violating law (2)/(2'); (b) tight 4-cut gluing.
 - Grammar depth 3: 527 nested square/triangle expressions evaluated, all rho = sigma = 4 exactly; stopped (no variation).
 - Twisted ladder prisms stopped: (4,4,5) 21 hub-twists max 1.2069; (4,5,6) 9 max 1.2190.
+
+## 2026-11-26 — RIGID LIMIT of every CHP vertex (sup over all path-stretchings; search/rigid_limit_scan.py)
+- Stretching 1-paths never lowers the gap (VVBM L3), so each SEP vertex with 1-edges seeds an infinite family; its rigid
+  limit is the family's sup. CHP computed gaps only at native n; VVBM bounds families only for excess <= 6.
+- n=6..10 complete: excess<=6 max exactly 4/3; excess 7 (uncovered) max 1.25.
+- n=11 (partial): excess 7 max 1.25, excess 8 max 1.20. n=12 (partial): excess 7 reaches EXACTLY 4/3 (lb=ub), excess 8 max 1.25.
+- The excess-7 4/3 cases (idx 603, 617 at n=12) are hidden prisms: 1/3 on three rigid paths, ZERO on all fractional
+  edges (even 1/4, 3/4 ones) — Lemma A equality. Higher excess => lower limits (consistent with VVBM few-edges hypothesis).
