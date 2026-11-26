@@ -44,3 +44,4 @@ Format: date — experiment — result — why it died.
 - Facet strengths: comb 10/9, clique tree 8/7, path ->4/3, crown 11/10, hypohamiltonian 11/10, star <= 4/3 (agent proof),
   domino-parity <= 10/9 (agent proof), ladder ~8/7 (pattern). OPEN: bipartition with >=3 handles, binested, GDP, chain.
 - Bond+triple square design (own, search/bondtri.py): s=6 gives 7/6 for 5 random arrangements. Tour dodges via other patterns.
+- Bond+triple s=12 (n0=48, seed 1): timed out; LP upper bound 1.305 < 4/3, so this instance cannot beat 4/3. Dead.
