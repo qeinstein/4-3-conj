@@ -56,3 +56,10 @@ Corollary of Boyd–Carr: hubs made of 1/2-triangles never do. Target: square (4
 Every 4/3-tight instance found in any class has ZERO length on all fractional edges (Lemma A equality case: generalized prisms).
 A counterexample must be tight (>= 4/3) with POSITIVE fractional-edge lengths — never observed. Where fractional edges carry
 length, tours gain on hubs (e.g. 1/2-triangle: tour t vs LP 1.5t), and every design balanced so far loses that gain back.
+
+## Why prism-like designs can't be tight with positive hub lengths (own analysis, 2026-11-26)
+Prism with arm units (P = odd traversal, T = connected even cover, T2 = split even cover, L = LP) and 1/2-triangle hubs (len t):
+tour = min(2P + T2 + 4t  [even arm split -> hubs must connect internally],  2P + T + 2t), LP = 3L + 3t.
+Hub saturation (4t vs 3t) requires the first option to bind, i.e. T - T2 >= 2t, while arm saturation needs T2 = 2L, P = L.
+But T <= 2P (path out and back) and T2 <= T, so T - T2 > 0 forces T2 < 2P: the arm loses exactly what the hub gains.
+Finite paths realise the trade-off exactly (T - T2 = 2L/p) -> classical 1 + 1/(3+2S) family. Dead for all 2-terminal arms.
