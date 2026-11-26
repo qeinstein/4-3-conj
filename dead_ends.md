@@ -35,3 +35,12 @@ Format: date — experiment — result — why it died.
   n0=6:3, 8:10, 10:47, 12:330, 14:3184 templates.  Max limit gap = 4/3 EXACTLY at every n0 >= 6; never above.
 - theta-refinement (x re-optimised over SEP for worst lengths) at n0=12: still 4/3.
 - Explained by own lemma (map.md): 1/3-PM decomposition gives 4/3 unless connectivity defects bite; they don't at this size.
+
+## 2026-11-26 — Ideation round 1 (lit/ideation_1.md) + facet strengths (lit/facet_strength.md)
+- Lemma A (agent, proved): fractional edges of length 0 => gap <= 4/3. Counterexample needs length on fractional edges.
+- Clean-1/3 certificate (agent, proved): LP over PMs certifies <= 4/3 for all lengths/subdivisions. Empirically every
+  4/3-tight template is certified; uncertified ones stay <= 9/7. "Tightness and connectivity defect never coexist" (n0<=14).
+- Hub substitution across 3-arm cuts: reduction to single hub (37 hubs from n<=10: exactly 4/3). Square donuts (4k-6)/(3k-4).
+- Facet strengths: comb 10/9, clique tree 8/7, path ->4/3, crown 11/10, hypohamiltonian 11/10, star <= 4/3 (agent proof),
+  domino-parity <= 10/9 (agent proof), ladder ~8/7 (pattern). OPEN: bipartition with >=3 handles, binested, GDP, chain.
+- Bond+triple square design (own, search/bondtri.py): s=6 gives 7/6 for 5 random arrangements. Tour dodges via other patterns.

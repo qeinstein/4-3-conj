@@ -47,8 +47,14 @@ def tsp_int(cint):
 
 def tsp(cmat, scale=10 ** 7):
     c = np.asarray(cmat, dtype=float)
-    ci = np.rint(c * scale).astype(np.int64)
-    v, t = tsp_int(ci)
+    if c.shape[0] > 19:
+        import concorde
+        sc = min(scale, int(2 ** 30 / max(1e-12, c.max())))
+        ci = np.rint(c * sc).astype(np.int64)
+        v, t, _ = concorde.solve(ci)
+    else:
+        ci = np.rint(c * scale).astype(np.int64)
+        v, t = tsp_int(ci)
     n = len(t)
     true = sum(c[t[i], t[(i + 1) % n]] for i in range(n))
     return true, t
