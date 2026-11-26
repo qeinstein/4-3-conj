@@ -1,0 +1,9 @@
+it 0 best 1.100000 batch-max 1.100000 mean 1.0090 15s
+it 1 best 1.100000 batch-max 1.050000 mean 1.0021 2s
+it 2 best 1.100000 batch-max 1.050000 mean 1.0090 6s
+it 3 best 1.100000 batch-max 1.100000 mean 1.0194 14s
+it 4 best 1.100000 batch-max 1.100000 mean 1.0062 9s
+it 5 best 1.100000 batch-max 1.100000 mean 1.0118 13s
+it 6 best 1.100000 batch-max 1.066667 mean 1.0101 15s
+it 7 best 1.100000 batch-max 1.100000 mean 1.0142 22s
+it 8 best 1.100000 batch-max 1.100000 mean 1.0104 11s

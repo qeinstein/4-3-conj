@@ -1,0 +1,12 @@
+it 0 best 1.200000 batch-max 1.200000 mean 1.0231 9s
+it 1 best 1.266667 batch-max 1.266667 mean 1.0664 12s
+it 2 best 1.266667 batch-max 1.233333 mean 1.0097 1s
+it 3 best 1.266667 batch-max 1.266667 mean 1.0366 5s
+it 4 best 1.266667 batch-max 1.266667 mean 1.0208 3s
+it 5 best 1.266667 batch-max 1.266667 mean 1.0292 6s
+it 6 best 1.266667 batch-max 1.266667 mean 1.0643 16s
+it 7 best 1.266667 batch-max 1.233333 mean 1.0361 11s
+it 8 best 1.283333 batch-max 1.283333 mean 1.0604 14s
+it 9 best 1.283333 batch-max 1.266667 mean 1.0341 13s
+it 10 best 1.283333 batch-max 1.250000 mean 1.0465 11s
+it 11 best 1.283333 batch-max 1.266667 mean 1.0306 5s
