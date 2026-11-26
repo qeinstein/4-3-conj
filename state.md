@@ -12,7 +12,15 @@
 - Engine A reproduces Benoit–Boyd max gaps: n=6 10/9, 7 9/8, 8 8/7, 9 7/6, 10 20/17 (results/gap_v*.tsv).
 
 ## Running / queued
-- n=11 all vertices (2 workers, results/gap_v11_{0,1}.tsv).
+- (stopped) n=11 engine-A re-run: redundant, CHP already did n<=16.
+
+## Done experiments
+- Chain composition limit (engine/chain.py chain_gap): n<=10 gadgets, best 16/13. dead end.
+- Prism-gadget rho (engine/chain.py prism_rho, search/rho_scan.py): m<=10, plain path optimal. dead end.
+
+## Next
+- Cubic 3-edge-connected NON-Hamiltonian supports with x=2/3 (map item 8), n>=18, weighted lengths (engine A).
+- Think: structures with support > n+7 that are not prism-like.
 
 ## Data
 - data/bonndata (gitignored): vertices6..12, half_integral_vertices6..14 (Cook–Hougardy–Petrich).

@@ -1,0 +1,30 @@
+# Map: constraints any counterexample must satisfy
+
+Sources in lit/*.md (CHP = Cook–Hougardy–Petrich arXiv:2603.12995 v5; VVBM = Villa–Vercesi–Barta–Mastrolilli arXiv:2507.07003).
+Let x* be a SEP-optimal vertex for the counterexample cost c (equivalently: any SEP point x with gap(x) > 4/3).
+
+## Hard constraints (proven)
+1. n >= 17 (all vertices enumerated, max gap < 4/3 for n <= 16, CHP). If x* half-integral: n >= 19 (CHP).
+2. |supp(x*)| >= n+7 (VVBM Thm 6.1; caveat: n+6 case used incomplete n=11,12 lists).
+3. Not a "triangle point" (1/2-edges forming disjoint triangles) (Boyd–Carr).
+4. Half-integral x*: gap <= 1.4983 (Gupta et al.), contains a degree cut (Jin–Klein–Williamson); square points <= 10/7.
+5. If c is a graph metric (unit lengths): not cubic, not subcubic, not claw-free-max-deg-3 blocks (Boyd et al., Mömke–Svensson); gap <= 7/5.
+6. Costs not in {1,2} only (1,2-TSP gap <= 5/4).
+7. OPT > 6/5 * (optimal integer 2-matching), since 2-matching <= 10/9 SEP (Schalekamp–Williamson–van Zuylen).
+8. Everywhere-2/3 on cubic 3-edge-connected support: support non-Hamiltonian (Hamiltonian => <= 9/7); gap <= 27/19.
+9. gap < 3/2 - 1e-36 (KKO).
+
+## WLOG reductions
+- Worst metric for a fixed x is a shortest-path metric of supp(x) with lengths l >= 0 (our engine A form).
+- Carr–Vempala: WLOG x = 2/k uniform on a k-regular k-edge-connected multigraph.
+- Cubic support, 1-edges a perfect matching, fractional edges a 2-factor with values theta/1-theta (Carr–Ravi/Boyd–Carr).
+- Subdividing an x=1 edge never lowers gap (VVBM Lemma 3); contracting a tight set never raises it (folklore/derived).
+
+## Best known structures
+- Benoit–Boyd 3-path prism: two 1/2-triangles joined by 3 paths with a,b,c edges, gap 1 + 1/(3 + 2(1/a+1/b+1/c)).
+  Unique maximizer for every n <= 16 (CHP), conjectured max for all n. -> 4/3 - 2/(n+3).
+
+## Our derived constraints
+- Prism-gadget reduction: 3 gadgets in the prism give gap -> rho/3. For all gadgets with m <= 10 vertices, rho <= 4 - 2/(m-1)
+  (plain path optimal). So a counterexample is NOT a prism whose three arms are small (<=10-vertex) path-LP gadgets.
+- Chain compositions of n<=10 gadgets: limit < 4/3.

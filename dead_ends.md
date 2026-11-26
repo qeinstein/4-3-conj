@@ -1,3 +1,18 @@
 # Dead ends (do not repeat)
 
 Format: date — experiment — result — why it died.
+
+## 2026-11-26 — Chain composition of gadgets (cut an x=1 edge s-t of a SEP vertex, chain k copies)
+- Limit gap (k->inf) = max_{l,lam} min(P+lam, T2+2lam)/(L+lam). Scanned all bonndata vertices n=6..10, every x=1 edge.
+- Best limits: 8/7, 7/6, 6/5, 17/14, 16/13 (n=6..10). Each ~ the 3-path value at n+3. Below 4/3. Not a new mechanism.
+
+## 2026-11-26 — Prism-gadget reduction (rho test)
+- Replace the 3 paths of the Benoit–Boyd prism by copies of a 2-terminal gadget (path-LP point on S, terminals s,t).
+  With negligible triangle lengths: OPT/LP -> rho/3 where rho = max_l min(2P+T2, T+2T2)/L
+  (P = Ham s-t path, T = closed tour, T2 = cheapest closed cover whose components each contain s or t).
+  rho > 4 would give a counterexample with n ~ 3|S|+6.
+- Gadget extreme points on m vertices = SEP vertices on m vertices minus an x=1 edge. Scanned ALL for m=6..10.
+- Result: max rho = 4 - 2/(m-1) attained only by the plain path. The best genuinely fractional gadget on m vertices
+  has rho = path value on m-3 vertices (3.25, 3.333, 3.5, 3.6, 3.667). Fractional structure wastes 3 vertices.
+- Why dead: within this composition the plain path is optimal; it only reproduces the 4/3 limit from below.
+  (Could revisit for m=11,12 but trend is exact and monotone.)

@@ -5,3 +5,4 @@
 [vertices11.txt] idx 30 new best 1.142857143
 [vertices11.txt] idx 50 new best 1.142857143
 [vertices11.txt] idx 192 new best 1.176470588
+[vertices11.txt] idx 488 new best 1.187500000
