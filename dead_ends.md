@@ -22,3 +22,10 @@ Format: date — experiment — result — why it died.
 - All units from bonndata m=6..10: max sigma = 4 EXACTLY (checked in rational arithmetic), attained only by
   degenerate lengths (unit behaves as a single edge: P=1,T=2,L=1). Never > 4.
 - Why dead: 2-terminal (2-edge-cut) compositions appear locally capped at 4/3. Counterexample needs non-local structure.
+
+## 2026-11-26 — Port-constrained clusters (analytic)
+- Clusters = cycles alternating rigid arms (len alpha) and heavy F-edges (x=1-theta, len 0); light F-edges (x=theta=1/r,
+  len 1) join clusters; pairs of lights at a heavy edge form a "port". Tour either keeps ports (light cost ~2/cluster via
+  a spanning tree of length-2 port-cycles) or switches ports (extra arm alpha). Per cluster: tour ~ min(r a+2, r a+1+a),
+  LP = r a + 1 -> max (r+2)/(r+1) = 4/3 at r=2 (theta=1/2), alpha=1. Same mechanism as the prism/donut. Dead.
+- Also analytic: theta->0 "2-factor + light edges" contracts to a uniform 2/k point on the cluster graph: no gain.
