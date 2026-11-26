@@ -1,1 +1,6 @@
 n=9 it 13: uncertified, rigid gap 1.272727 (ub 1.272727) [feasible 3 cert 2 unc 1]
+n=9 it 3198: uncertified, rigid gap 1.285714 (ub 1.285714) [feasible 965 cert 957 unc 8]
+done n=9: feasible 9268, certified 9198, uncertified 70, best 1.2857142857142652
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

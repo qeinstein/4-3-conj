@@ -1,0 +1,10 @@
+child 107 sub1 m=13: seed ratio 1.157895 (ub 1.157895) r=1.2308 m=0.7692 b=0.3158
+child 209 sub1 m=12: seed ratio 1.142857 (ub 1.142857) r=1.2222 m=0.6667 b=0.3571
+child 267 sub1 m=12: seed ratio 1.166667 (ub 1.166667) r=1.2000 m=1.0000 b=0.1667
+child 58 sub1 m=10: seed ratio 1.153846 (ub 1.153846) r=1.2000 m=0.9000 b=0.2308
+child 8 sub1 m=9: seed ratio 1.125000 (ub 1.125000) r=1.2000 m=0.6000 b=0.3750
+child 115 sub1 m=11: seed ratio 1.142857 (ub 1.142857) r=1.1667 m=1.0000 b=0.1429
+child 293 sub1 m=12: seed ratio 1.135135 (ub 1.135135) r=1.2000 m=0.7200 b=0.3243
+child 78 sub1 m=12: seed ratio 1.153846 (ub 1.153846) r=1.2000 m=0.9000 b=0.2308
+child 13 sub1 m=7: seed ratio 1.000000 (ub 1.000000) r=1.0000 m=1.0000 b=0.1429
+child 15 sub1 m=9: seed ratio 1.000000 (ub 1.000000) r=1.0000 m=1.0000 b=0.1111

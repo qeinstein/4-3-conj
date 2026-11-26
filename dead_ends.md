@@ -126,3 +126,4 @@ Format: date — experiment — result — why it died.
   half-integral gap > 4/3 from n=9 (11/8 [SBG]); encoded n0=18 lies beyond all symmetric verification.
 - Random derangement pairs: n=6: 94/94 certified <= 4/3; n=9: 101/102 certified, uncertified one = 6/5.
   Mechanism: doubled arms release direction, and the 1/3-PM certificate exploits exactly that. Large samples n=9,10 running.
+- ATSP encoding n=9 DONE: 30000 samples, 9268 SEP-feasible, 9198 certified <= 4/3, 70 uncertified, best 9/7.
