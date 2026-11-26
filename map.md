@@ -46,3 +46,8 @@ tour can choose the odd arms as a 2-factor Q of the (bridgeless cubic) hub graph
 cost <= 4/3 of the arm LP. => a counterexample needs hubs whose own pattern costs exceed 4/3 of their LP on average
 (avg over the three "pair" patterns), AND whose all-even pattern also exceeds 4/3 L.
 Corollary of Boyd–Carr: hubs made of 1/2-triangles never do. Target: square (4-cycle) hubs, theta != 1/2, nested designs.
+
+## Square points with rigid arms (2026-11-26)
+- k <= 5 squares exhaustive: all certified <= 4/3 except square donuts, gap (4k-6)/(3k-4) < 4/3.
+- Certificate (clean-1/3) proves <= 4/3 for ~all random k=6 templates. A counterexample here must defeat the certificate
+  AND be tight — never observed together.

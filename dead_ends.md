@@ -59,3 +59,6 @@ Format: date — experiment — result — why it died.
 ## 2026-11-26 — Square points (theta=1/2, Boyd–Sebő class), rigid arms, EXHAUSTIVE k=4 squares (n0=16)
 - 20 isomorphism classes (search/square_enum.py, nauty canonical dedup, stable over 20k extra samples).
 - 19/20 certified <= 4/3 by clean-1/3 certificate; remaining one: exactly 5/4. k=5 running.
+- Square points k=5 (n0=20): 94 classes, 93 certified <= 4/3; the uncertified one = 14/11. The uncertified k=4 (5/4) and k=5 (14/11)
+  templates are SQUARE DONUTS: gap (4k-6)/(3k-4) -> 4/3 from below (worst lengths: one matching per square + two arms).
+  => In square points (rigid arms), everything is certified or donut-like. Sampling k=6,8 running (expect donuts).
