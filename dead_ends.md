@@ -68,3 +68,4 @@ Format: date — experiment — result — why it died.
 - Inspected #2538: hubs = two odd F-cycles (9,7), worst lengths = 1/3 on three arms, ZERO on all fractional edges.
   This is the equality case of Lemma A (fractional lengths 0 => <= 4/3; defects repaired for free). Not real coexistence.
 - Square sampling: k=6 (20000 samples): 1007 certified, 1 uncertified (5/4). k=8 similar so far.
+- Square sampling k=8 (n0=32, 5000 samples): 3816 certified, 14 uncertified, best 5/4. Dead.

@@ -1,1 +1,4 @@
 it 1217 uncertified gap 1.250000 (ub 1.250000) [cert 225 unc 1]
+it 6402 uncertified gap 1.250000 (ub 1.250000) [cert 1206 unc 4]
+it 9687 uncertified gap 1.250000 (ub 1.250000) [cert 1807 unc 8]
+done: certified 3816, uncertified 14, best 1.250000000000553
