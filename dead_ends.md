@@ -144,3 +144,11 @@ Format: date — experiment — result — why it died.
 - BUG FIXED (rigid.Template.gap min_frac_share): best value counted the infeasible initial point. The "17/14 at share 0.9"
   was the uniform-length 14-vertex prism (artifact). Re-verified exactly (lb=ub): the 7-cycle hub structure beats the
   prism at every share (s=0.3: 1.2833 vs 1.2333; s=0.5: 1.25 vs 1.1667; s=0.9: 1.05 vs 1.0333). Shaped runs restarted.
+
+## 2026-11-26 — Shaped discovery -> chorded hubs -> nested chords = LADDER (rediscovery), exact series
+- Nested-chord hub family at fractional share 0.3: j=0..5: 1.2333, 1.2667, 1.2833, 1.2933, 1.3000, 1.3048; increments
+  1/(5(j+2)(j+3)), sum 1/10 => limit EXACTLY 4/3. A nested-chord hub = ladder (rails = cycle arcs x=1/2, rungs = chords
+  x=1) ending at the middle terminal: the "fractional rigid arm" derived analytically earlier. Limit = prism with one
+  ladder arm: tight at 4/3 with positive fractional length (share <= ~1/3), never above 4/3.
+- Both hubs chorded (7-cycles): s=0.3 up to 1.3000, s=0.5 up to 1.2609. Same mechanism.
+- Corrected shaped reverse searches: s=0.3 best 1.2933 (n=14), s=0.6 1.200, s=0.9 1.1333; plateaus.
