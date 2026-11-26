@@ -44,3 +44,17 @@
   union/arm/closed_value with linear cost tracking; engine/hubopt.worst_case = worst-case-length LP using it.
   Validated vs Held–Karp (18-vertex triangle designs, 12-vertex square designs): exact match.
   => exact gap of recursive/fractal structured instances of unbounded size.
+
+## RESUME POINT (2026-11-26, usage limit reached)
+Running local jobs (check results on resume, do not restart if still alive: `pgrep -fa python3`):
+- search/meredith.py petersen -> results/log_meredith.txt, results/meredith_petersen.json (n=70 Meredith graph, x=1/2, engine A + Concorde).
+- search/rigid_scan.py on results/templates/t16.txt (41460 templates, 3 workers) -> results/rigid_t16_*.tsv. Look for col2 > 1.3333334.
+- search/square_search.py k=4 -> results/square_k4.jsonl (hill climb; best 1.25 so far).
+- search/bondtri.py 12 1 may have finished (output lost if so; rerun only if needed).
+Next steps, in priority order:
+1. Read Meredith result. If gap is interesting, try other non-Hamiltonian cubic outer graphs (snarks) and K_{k+1,k} blocks.
+2. Bipartition inequalities with >=3 handles (strength open): agent was stopped before finishing; lit/bipartition.md and
+   search/bipartition.py may be partial. Get the Naddef–Rinaldi definition, compute strengths for h=3,4.
+3. Use the clean-1/3 certificate (lit/ideation_1.md §0.2) to filter n0=16/18 templates (theta in {1/2,1/3,2/5}).
+4. Port galg to C for 6-terminal hubs (thick prism, 4-port gluing C3 from ideation_1.md).
+Nothing has exceeded 4/3. No candidate has gone through the gate.
