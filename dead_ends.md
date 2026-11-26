@@ -110,3 +110,5 @@ Format: date — experiment — result — why it died.
 - Twisted ladder prisms (own): (4,4,5) 1.207, (5,5,5) 1.222, (4,5,6) 1.219 — NOTE rigid MILP may not converge at n0>=30,
   these are lower bounds. Trend toward 4/3 from below.
 - Remaining loopholes per agent: (a) a 2-terminal piece with 11-16 vertices violating law (2)/(2'); (b) tight 4-cut gluing.
+- Grammar depth 3: 527 nested square/triangle expressions evaluated, all rho = sigma = 4 exactly; stopped (no variation).
+- Twisted ladder prisms stopped: (4,4,5) 21 hub-twists max 1.2069; (4,5,6) 9 max 1.2190.
