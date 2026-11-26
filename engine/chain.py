@@ -124,7 +124,7 @@ def chain_gap(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False):
     return best[0], ub, best[1], best[2]
 
 
-def prism_rho(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False, series=False):
+def prism_rho(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False, series=False, law=None):
     """rho = max_l min(2P + T2, T + 2 T2) / x.l .  rho > 4  ==> counterexample (3 gadgets in a prism).
     series=True: sigma = max_l min(2P + T, 3T)/x.l  (unit repeated in series along each prism arm)."""
     ne = len(E)
@@ -140,6 +140,10 @@ def prism_rho(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False, series=Fals
             T2 = T
             rT2 = rT
         val = min(2 * P + T2, T + 2 * T2)
+        if law == 'law2':
+            val = 2 * P + T2
+        elif law == 'law2p':
+            val = 2 * P + T
         if val > best[0]:
             best = (val, l.copy())
         RP.append(rP); RT2.append(rT2); RT.append(rT)
@@ -149,8 +153,12 @@ def prism_rho(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False, series=Fals
         for R, k in ((RP, ne), (RT2, ne + 1), (RT, ne + 2)):
             for row in R:
                 a = np.zeros(nv); a[:ne] = -row; a[k] = 1; A.append(a); b.append(0)
-        a = np.zeros(nv); a[ne + 3] = 1; a[ne] = -2; a[ne + 1] = -1; A.append(a); b.append(0)
-        a = np.zeros(nv); a[ne + 3] = 1; a[ne + 2] = -1; a[ne + 1] = -2; A.append(a); b.append(0)
+        if law == 'law2p':
+            a = np.zeros(nv); a[ne + 3] = 1; a[ne] = -2; a[ne + 2] = -1; A.append(a); b.append(0)
+        else:
+            a = np.zeros(nv); a[ne + 3] = 1; a[ne] = -2; a[ne + 1] = -1; A.append(a); b.append(0)
+            if law is None:
+                a = np.zeros(nv); a[ne + 3] = 1; a[ne + 2] = -1; a[ne + 1] = -2; A.append(a); b.append(0)
         Aeq = np.r_[x, 0, 0, 0, 0][None, :]
         cobj = np.zeros(nv); cobj[-1] = -1
         res = linprog(cobj, A_ub=np.array(A), b_ub=b, A_eq=Aeq, b_eq=[1.0],
