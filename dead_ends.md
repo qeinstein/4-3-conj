@@ -91,3 +91,11 @@ Format: date — experiment — result — why it died.
 - Pattern costs: every pair pattern = 4/3 L, all-even = L. Prism of two such hubs: tight exactly 4/3 at lambda = L/3.
 - But the explicit SEP point needs a 1/2-triangle bypass at each terminal and x=1 arcs: a TRIANGLE POINT (Boyd–Carr <= 4/3),
   hub length sits on x=1 arcs (Lemma A regime). Not new.
+
+## 2026-11-26 — Weighted x=2/3 on Tutte graph (n=46), Tutte-fragment amplification idea
+- Rationale: 2/3-uniform cubic class has only the 27/19 upper bound (HNR) when lengths are weighted; Tutte fragments force
+  Hamiltonian traversals to avoid one terminal pair (verified: fragment terminal pair (6,23) has no Hamiltonian path).
+- Engine A + Concorde: lower bound 1.017 (perturbed uniform lengths); cutting planes degenerate (ub frozen at 1.5: LP parks
+  length on single non-rigid edges which tours simply avoid). Exact gadget algebra: out of memory (cut-width too large in Python).
+- Analytic: forbidden-pattern surcharge in a fragment is a few edge-lengths; with lengths concentrated to make it count, the
+  metric degenerates and tours avoid those edges. Prior low. Parked (needs C gadget algebra to evaluate properly).
