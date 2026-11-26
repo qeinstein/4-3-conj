@@ -140,7 +140,9 @@ def prism_rho(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False, series=Fals
             T2 = T
             rT2 = rT
         val = min(2 * P + T2, T + 2 * T2)
-        if law == 'law2':
+        if law == 'P':
+            val = P
+        elif law == 'law2':
             val = 2 * P + T2
         elif law == 'law2p':
             val = 2 * P + T
@@ -153,7 +155,9 @@ def prism_rho(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False, series=Fals
         for R, k in ((RP, ne), (RT2, ne + 1), (RT, ne + 2)):
             for row in R:
                 a = np.zeros(nv); a[:ne] = -row; a[k] = 1; A.append(a); b.append(0)
-        if law == 'law2p':
+        if law == 'P':
+            a = np.zeros(nv); a[ne + 3] = 1; a[ne] = -1; A.append(a); b.append(0)
+        elif law == 'law2p':
             a = np.zeros(nv); a[ne + 3] = 1; a[ne] = -2; a[ne + 2] = -1; A.append(a); b.append(0)
         else:
             a = np.zeros(nv); a[ne + 3] = 1; a[ne] = -2; a[ne + 1] = -1; A.append(a); b.append(0)

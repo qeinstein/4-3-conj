@@ -71,3 +71,14 @@ equality case is not the only tight mechanism). Twist idea: hubs = 1/2-matchings
 rung parity, so hub matchings can make the 4L tour patterns fail to close into one tour. Caveat: zero-length hub edges /
 rungs make repairs free (contracting them gives a plain prism), so hub/rung lengths must be positive, which dilutes.
 Small ladders (2,2,3): max 6/5. Long ladders (4..6 rungs) running: search/thick_prism.py.
+
+## Reduction: path-TSP gap > 3/2 (with cheap closed cover) => TSP gap > 4/3   (own, 2026-11-26)
+Chain of copies of an s-t path-LP gadget (links of length lam): limit gap = max (2P - T2)/(L + P - T2) (lam = P - T2).
+With P = r L and T2 = L (closed cover as cheap as the LP, e.g. cycle with antipodal s,t): gap = (2r - 1)/r.
+Standard path-TSP example r = 3/2 gives exactly 4/3 (another tight family). The path-TSP integrality gap is OPEN in
+[1.5, 1.5273] (Zhong 2020 upper bound); r = 1.5273 would give 1.345 > 4/3. So disproving path-TSP's 3/2 conjecture with
+a gadget whose closed cover is ~L disproves the 4/3 conjecture. Exact small path gaps (path-LP vertices from CHP lists):
+n=6: 7/6, 7: 6/5, 8: 5/4, 9: 14/11 (slowly -> 3/2, like the cycle family).
+Absurd ideas checked and dead (analysis): zero-distance clusters (= contraction), uniform x on K_n (random tour = LP),
+mod-3/Grinberg obstructions (2/3-points dominated by half-integral templates), hierarchical degree cuts with path-hard
+children (closed-detour option gives exactly (2r-1)/r, same bound).

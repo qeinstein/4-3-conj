@@ -1,0 +1,3 @@
+idx 2 excess 7 rigid-limit gap 1.200000 (ub 1.200000)
+idx 368 excess 7 rigid-limit gap 1.250000 (ub 1.250000)
+idx 602 excess 7 rigid-limit gap 1.333333 (ub 1.333333)
