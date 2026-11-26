@@ -74,3 +74,8 @@ Format: date — experiment — result — why it died.
 - Unit = uncertified template (square donut k=4, 16 vertices) with one arm cut open; 3 copies as the arms of a prism.
 - Non-rigid unit test: rho = 3.375 < 4, sigma = 4 (degenerate). Exact rigid composite (n0=54, search/prism_of_units.py):
   gap exactly 4/3 — worst lengths collapse to the outer prism (Lemma A equality). Defects never get charged.
+
+## 2026-11-26 — Rigid-arm half-integral cubic templates, EXHAUSTIVE n0 = 16
+- All 41460 non-isomorphic (G, M): 2154 solved directly + rest certificate-first (search/cert_scan.py):
+  1855 uncertified solved exactly. Max limit gap over all = 1.333333333 (exactly 4/3). Never above.
+- So: every cubic half-integral rigid template with n0 <= 16 has gap <= 4/3 (n0 = 6..16 exhaustive).
