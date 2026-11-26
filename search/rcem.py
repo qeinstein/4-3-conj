@@ -14,6 +14,7 @@ import core  # noqa: E402
 import rigid  # noqa: E402
 
 n, iters, batch, seed, outp = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), sys.argv[5]
+FRAC = float(sys.argv[6]) if len(sys.argv) > 6 else 0.0
 rng = np.random.default_rng(seed)
 iu = np.triu_indices(n, 1)
 m = len(iu[0])
@@ -44,7 +45,7 @@ def score(E, x):
     if not rig or len(rig) == len(E):
         s = 1.0 if len(rig) == len(E) else core.gap_of_point(n, E, x, max_iter=300, tol=1e-7)[0]
     else:
-        s = rigid.Template(n, E, x, rig).gap(max_iter=300)[0]
+        s = rigid.Template(n, E, x, rig).gap(max_iter=300, min_frac_share=FRAC)[0]
     seen[key] = s
     return s
 

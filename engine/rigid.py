@@ -115,7 +115,7 @@ class Template:
             r[f] = v
         return r
 
-    def gap(self, max_iter=500, tol=1e-7, verbose=False, init=None):
+    def gap(self, max_iter=500, tol=1e-7, verbose=False, init=None, min_frac_share=0.0):
         m = len(self.E)
         ln = np.ones(m) / self.x.sum() if init is None else np.asarray(init, float)
         rows = []
@@ -127,7 +127,12 @@ class Template:
             rows.append(self.row(o, y))
             Rm = np.array(rows)
             Aub = np.hstack([-Rm, np.ones((len(rows), 1))])
-            res = linprog(np.r_[np.zeros(m), -1.0], A_ub=Aub, b_ub=np.zeros(len(rows)),
+            bub = np.zeros(len(rows))
+            if min_frac_share > 0:
+                fr = np.array([0.0 if i in self.rigid else self.x[i] for i in range(m)])
+                Aub = np.vstack([Aub, np.r_[-fr, 0.0][None, :]])
+                bub = np.r_[bub, -min_frac_share]
+            res = linprog(np.r_[np.zeros(m), -1.0], A_ub=Aub, b_ub=bub,
                           A_eq=np.r_[self.x, 0.0][None, :], b_eq=[1.0],
                           bounds=[(0, None)] * m + [(None, None)], method="highs")
             ub = -res.fun

@@ -130,3 +130,10 @@ Format: date — experiment — result — why it died.
 - ATSP encoding n=10 DONE: 9546 SEP-feasible, 9493 certified <= 4/3, 53 uncertified, best 9/7. Encoding route dead.
 - Rigid-limit scan n=11 COMPLETE (all vertices with 1-edges): excess 3-6 max 4/3; excess 7 (1996 vertices, uncovered by
   VVBM) max exactly 4/3 (hidden prisms); excess 8 (1792) max 1.25. => no stretching family of any 11-vertex SEP vertex beats 4/3.
+
+## 2026-11-26 — Discovery searches (model-free)
+- Forward CEM over weighted graphs (search/cem.py) + exact polish (search/polish.py): calibrated (n=10 rediscovers 20/17).
+  n=18: best polished 27/22 (n+4 support), 1.204 (n+6). Running.
+- Reverse CEM over SEP vertices scored by rigid limit (search/rcem.py): n=14 converges to a 4/3 PLATEAU (hidden prisms).
+- Objective shaping: gap subject to fractional edges carrying >= 30% of LP (rigid.Template.gap(min_frac_share)).
+  Prism drops to 1.2333 under this constraint. Shaped searches n=14,16 running (target: beat 1.2333; >4/3 = counterexample).
