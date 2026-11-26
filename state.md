@@ -34,3 +34,13 @@
 ## Data
 - data/bonndata (gitignored): vertices6..12, half_integral_vertices6..14 (Cook–Hougardy–Petrich).
   README says all vertices enumerated through n=16 and half-integral through n=18 by them.
+
+## 2026-11-26 (later): construction-first pivot (user: brute force unlikely to work)
+- PROVED (own lemma, see map.md): arms + negligible-cost parity hubs <= 4/3 (1/3 vector in PM polytope of any bridgeless cubic hub graph).
+- Pure 1/2-triangle + arm designs are triangle points: Boyd–Carr proved <= 4/3. Must use squares / longer F-cycles.
+- Boyd–Carr points (cubic, 1-edge perfect matching, fractional edges = disjoint 4-cycles, theta free) are a FUNDAMENTAL class:
+  a counterexample exists iff one exists there. Square points (theta=1/2) gap in [4/3, 10/7] (Boyd–Sebő).
+- NEW TOOL engine/galg.py: exact k-terminal gadget algebra (states = arm parities + connectivity partition), ops
+  union/arm/closed_value with linear cost tracking; engine/hubopt.worst_case = worst-case-length LP using it.
+  Validated vs Held–Karp (18-vertex triangle designs, 12-vertex square designs): exact match.
+  => exact gap of recursive/fractal structured instances of unbounded size.

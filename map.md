@@ -39,3 +39,10 @@ Let x* be a SEP-optimal vertex for the counterexample cost c (equivalently: any 
 - => Any counterexample in this model needs a CONNECTIVITY DEFECT: tight cuts consisting only of F-edges (>= 4 half
   edges) that matchings in the 1/3-decomposition swallow entirely, with no cheaper fix.
 - Scans: n0 <= 12 all templates: max exactly 4/3. n0 = 14 running.
+
+## Lemma (own, 2026-11-26): parity hubs cannot beat 4/3
+If an instance consists of x=1 arms (any lengths, rigid or not) joined at 3-terminal hubs of negligible length, the
+tour can choose the odd arms as a 2-factor Q of the (bridgeless cubic) hub graph drawn from the 1/3-PM decomposition:
+cost <= 4/3 of the arm LP. => a counterexample needs hubs whose own pattern costs exceed 4/3 of their LP on average
+(avg over the three "pair" patterns), AND whose all-even pattern also exceeds 4/3 L.
+Corollary of Boyd–Carr: hubs made of 1/2-triangles never do. Target: square (4-cycle) hubs, theta != 1/2, nested designs.
