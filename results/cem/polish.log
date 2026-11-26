@@ -2,3 +2,4 @@
 23:16 results/cem/n18_s2_best.json 803955fb :: instance score 1.032258; support |E|=24 (n+6); polished worst-case gap 1.204082 x values: [0.5, 1.0] 
 23:26 results/cem/n18_s1_best.json 23c130f2 :: instance score 1.063830; support |E|=22 (n+4); polished worst-case gap 1.213415 x values: [0.5, 1.0] 
 23:27 results/cem/n18_s2_best.json b814f680 :: instance score 1.046154; support |E|=21 (n+3); polished worst-case gap 1.226415 x values: [0.5, 1.0] 
+00:08 results/cem/n18_s1_best.json edb572f0 :: instance score 1.066667; support |E|=25 (n+7); polished worst-case gap 1.193548 x values: [0.25, 0.5, 0.75, 1.0] 

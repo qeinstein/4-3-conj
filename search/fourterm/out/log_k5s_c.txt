@@ -4,3 +4,7 @@ child 13 k5: best 1.133333
 child 8 k5 (0, 1, 2, 3): n=30 gap 1.111111 ub 1.111111 at-seed None (18.8s)
 child 8 k5 (0, 1, 3, 2): n=30 gap 1.111111 ub 1.111111 at-seed None (21.7s)
 child 8 k5 (0, 2, 3, 1): n=30 gap 1.111111 ub 1.111111 at-seed None (239.4s)
+child 8 k5 (0, 3, 2, 1): n=30 gap 1.111111 ub 1.111111 at-seed None (258.1s)
+child 8 k5: best 1.111111
+child 209 k5 (0, 1, 2, 3): n=40 gap 1.111111 ub 1.111111 at-seed None (60.8s)
+child 209 k5 (0, 1, 3, 2): n=40 gap 1.111111 ub 1.111111 at-seed None (9.6s)

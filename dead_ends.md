@@ -152,3 +152,8 @@ Format: date — experiment — result — why it died.
   ladder arm: tight at 4/3 with positive fractional length (share <= ~1/3), never above 4/3.
 - Both hubs chorded (7-cycles): s=0.3 up to 1.3000, s=0.5 up to 1.2609. Same mechanism.
 - Corrected shaped reverse searches: s=0.3 best 1.2933 (n=14), s=0.6 1.200, s=0.9 1.1333; plateaus.
+
+## 2026-11-27 — 4-terminal children in 4-regular parents (lit/four_terminal.md, search/fourterm/)
+- 380 distinct children (tight 4-cuts of four 1/2-edges) from n=7..11 vertices. Seed ratio max 9/8; (2r+m)/L max 3.25
+  (< 4): double pass always costs <= L. Exact composites (2-copy, doubled triangle, K5 parents, n up to 40): max 13/11.
+- Law 2r + m <= 4 holds with wide margin. Remaining loophole: children |S| >= 9 with all six pair passes ~1.5L.

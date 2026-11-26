@@ -1,0 +1,2 @@
+{"name": "diamond2", "n": 12, "sep": 16.0, "opt": 16.0, "ratio": 1.0, "supp": 3, "xvals": [0.5, 1.0], "polish": 1.1935483870967736, "time": 1.1}
+{"name": "laakso1", "n": 6, "sep": 8.0, "opt": 8.0, "ratio": 1.0, "supp": 0, "xvals": [1.0], "polish": 0.9999999999999999, "time": 0.0}
