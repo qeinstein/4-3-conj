@@ -82,3 +82,14 @@ n=6: 7/6, 7: 6/5, 8: 5/4, 9: 14/11 (slowly -> 3/2, like the cycle family).
 Absurd ideas checked and dead (analysis): zero-distance clusters (= contraction), uniform x on K_n (random tour = LP),
 mod-3/Grinberg obstructions (2/3-points dominated by half-integral templates), hierarchical degree cuts with path-hard
 children (closed-detour option gives exactly (2r-1)/r, same bound).
+
+## Lifting principle (Santos/Hirsch style) and the 4-terminal law (2026-11-26)
+Counterexamples to "impossible" conjectures typically come from a SEED violating a weaker local property + a LIFTING.
+Our liftings and their seed conditions:
+- prism / cubic hub graph of 2-terminal gadgets: 2P+T2 > 4L or 2P+T > 4L (laws 2, 2'); none found (m<=10 exhaustive, nested grammar).
+- chain: (2P-T2)/(L+P-T2) > 4/3  <=>  2P+T2 > 4L; with T2=L reduces to path-TSP gap r > 3/2 (open, in [1.5,1.5273]).
+- ATSP -> STSP rigid in/out encoding: seed = half-integral ATSP gap > 4/3 (exists at n=9); but certificate kills encodings.
+- 4-terminal children (tight cut of four 1/2-edges) in any 4-regular parent (JKW degree-cut regime):
+  per-child options pair-pass r L + b, detour/double m L + 2b  ->  ratio (2r-m)/(1+r-m) > 4/3  <=>  2r + m > 4,
+  r = cheapest of the 6 terminal-pair Hamiltonian passes, m = min(closed detour, double pass, multi-terminal covers).
+  UNTESTED: seed = a 4-terminal child with 2r + m > 4.

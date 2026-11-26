@@ -1,0 +1,1 @@
+n=9 it 13: uncertified, rigid gap 1.272727 (ub 1.272727) [feasible 3 cert 2 unc 1]

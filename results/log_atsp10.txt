@@ -1,0 +1,1 @@
+n=10 it 190: uncertified, rigid gap 1.272727 (ub 1.272727) [feasible 64 cert 63 unc 1]
