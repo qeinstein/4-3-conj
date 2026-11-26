@@ -169,16 +169,19 @@ def gap_of_point(n, E, x, max_iter=2000, tol=1e-9, verbose=False, init_tours=Non
                 mult[eid[(p, q)]] += 1
         return mult
 
-    # initial lengths: all equal
+    # initial lengths: all equal (or given)
     l = np.ones(m) / x.sum() if init_l is None else np.asarray(init_l, float) / float(np.asarray(init_l) @ x)
-    best_lb = 0.0
+    best_lb, l_best = 0.0, l.copy()
+    alpha = 0.5          # in-out stabilisation: separate at alpha*l_LP + (1-alpha)*l_best
+    ub = np.inf
+    l_eval = l
     for it in range(max_iter):
-        d, nxt = closure(n, E, l)
+        d, nxt = closure(n, E, l_eval)
         opt, tour = tsp(d)
-        lb = opt  # = min_H l(H) with l.x = 1  -> a valid lower bound on gap
-        best_lb = max(best_lb, lb)
-        rows.append(tour_to_row(tour, nxt))
-        # LP: vars (l_1..l_m, z); max z s.t. z - row.l <= 0, x.l = 1, l >= 0
+        row = tour_to_row(tour, nxt)
+        rows.append(row)
+        if opt > best_lb:
+            best_lb, l_best = opt, l_eval.copy()
         R = np.array(rows)
         Aub = np.hstack([-R, np.ones((len(rows), 1))])
         bub = np.zeros(len(rows))
@@ -186,14 +189,18 @@ def gap_of_point(n, E, x, max_iter=2000, tol=1e-9, verbose=False, init_tours=Non
         res = linprog(np.r_[np.zeros(m), -1.0], A_ub=Aub, b_ub=bub, A_eq=Aeq, b_eq=[1.0],
                       bounds=[(0, None)] * m + [(None, None)], method="highs")
         ub = -res.fun
-        l = res.x[:m]
+        l_lp = res.x[:m]
         if verbose:
-            print(f"  it {it}: lb {best_lb:.6f} ub {ub:.6f}")
+            print(f"  it {it}: lb {best_lb:.6f} ub {ub:.6f}", flush=True)
         if ub - best_lb < tol:
             break
-    d, nxt = closure(n, E, l)
-    opt, tour = tsp(d)
-    return min(ub, opt), l, rows
+        # if the last cut did not separate the previous LP point, move toward the LP point (mis-pricing guard)
+        if len(rows) > 1 and row @ l_lp >= ub - 1e-9:
+            alpha = min(1.0, alpha * 1.5 + 0.1)
+        else:
+            alpha = max(0.3, alpha * 0.9)
+        l_eval = alpha * l_lp + (1 - alpha) * l_best
+    return best_lb, l_best, rows
 
 
 def to_cert(n, E, x_frac, l_int):

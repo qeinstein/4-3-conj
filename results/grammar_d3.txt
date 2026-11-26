@@ -436,3 +436,6 @@ depth 3 Q(S(E,E),Q(S(E,E),S(E,E),S(E,E)),Q(S(E,E),S(E,E),S(E,E))) rho 4.000000 (
 depth 3 Q(S(E,E),Q(S(E,E),S(E,E),S(E,E)),Q(S(E,E),S(E,E),Q(E,E,E))) rho 4.000000 (ub 4.000000)  sigma 4.000000
 depth 3 Q(S(E,E),Q(S(E,E),S(E,E),S(E,E)),Q(S(E,E),Q(E,E,E),Q(E,E,E))) rho 4.000000 (ub 4.000000)  sigma 4.000000
 depth 3 Q(S(E,E),Q(S(E,E),S(E,E),S(E,E)),Q(Q(E,E,E),Q(E,E,E),Q(E,E,E))) rho 4.000000 (ub 4.000000)  sigma 4.000000
+depth 3 Q(S(E,E),Q(S(E,E),S(E,E),Q(E,E,E)),Q(S(E,E),S(E,E),Q(E,E,E))) rho 4.000000 (ub 4.000000)  sigma 4.000000
+depth 3 Q(S(E,E),Q(S(E,E),S(E,E),Q(E,E,E)),Q(S(E,E),Q(E,E,E),Q(E,E,E))) rho 4.000000 (ub 4.000000)  sigma 4.000000
+depth 3 Q(S(E,E),Q(S(E,E),S(E,E),Q(E,E,E)),Q(Q(E,E,E),Q(E,E,E),Q(E,E,E))) rho 4.000000 (ub 4.000000)  sigma 4.000000
