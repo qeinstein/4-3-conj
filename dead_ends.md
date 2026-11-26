@@ -120,3 +120,9 @@ Format: date — experiment — result — why it died.
 - n=11 (partial): excess 7 max 1.25, excess 8 max 1.20. n=12 (partial): excess 7 reaches EXACTLY 4/3 (lb=ub), excess 8 max 1.25.
 - The excess-7 4/3 cases (idx 603, 617 at n=12) are hidden prisms: 1/3 on three rigid paths, ZERO on all fractional
   edges (even 1/4, 3/4 ones) — Lemma A equality. Higher excess => lower limits (consistent with VVBM few-edges hypothesis).
+
+## 2026-11-26 — ATSP -> STSP rigid-arm encoding (Santos-style lifting; search/atsp_encode.py)
+- Half-integral ATSP LP point (sigma1+sigma2)/2 -> cubic bipartite half-integral template (rigid in/out arms). ATSP
+  half-integral gap > 4/3 from n=9 (11/8 [SBG]); encoded n0=18 lies beyond all symmetric verification.
+- Random derangement pairs: n=6: 94/94 certified <= 4/3; n=9: 101/102 certified, uncertified one = 6/5.
+  Mechanism: doubled arms release direction, and the 1/3-PM certificate exploits exactly that. Large samples n=9,10 running.
