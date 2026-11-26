@@ -124,8 +124,9 @@ def chain_gap(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False):
     return best[0], ub, best[1], best[2]
 
 
-def prism_rho(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False):
-    """rho = max_l min(2P + T2, T + 2 T2) / x.l .  rho > 4  ==> counterexample (3 gadgets in a prism)."""
+def prism_rho(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False, series=False):
+    """rho = max_l min(2P + T2, T + 2 T2) / x.l .  rho > 4  ==> counterexample (3 gadgets in a prism).
+    series=True: sigma = max_l min(2P + T, 3T)/x.l  (unit repeated in series along each prism arm)."""
     ne = len(E)
     x = np.asarray(x, float)
     RP, RT2, RT = [], [], []
@@ -135,6 +136,9 @@ def prism_rho(m, E, x, s, t, max_iter=3000, tol=1e-9, verbose=False):
     for it in range(max_iter):
         P, rP, T2, rT2, rT = oracles(m, E, l, s, t)
         T = float(rT @ l)
+        if series:
+            T2 = T
+            rT2 = rT
         val = min(2 * P + T2, T + 2 * T2)
         if val > best[0]:
             best = (val, l.copy())

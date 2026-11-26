@@ -16,3 +16,9 @@ Format: date — experiment — result — why it died.
   has rho = path value on m-3 vertices (3.25, 3.333, 3.5, 3.6, 3.667). Fractional structure wastes 3 vertices.
 - Why dead: within this composition the plain path is optimal; it only reproduces the 4/3 limit from below.
   (Could revisit for m=11,12 but trend is exact and monotone.)
+
+## 2026-11-26 — Series-unit reduction (sigma test)
+- Arms of the prism = long series chains of a 2-terminal unit; gap -> sigma/3, sigma = max_l min(2P+T, 3T)/L.
+- All units from bonndata m=6..10: max sigma = 4 EXACTLY (checked in rational arithmetic), attained only by
+  degenerate lengths (unit behaves as a single edge: P=1,T=2,L=1). Never > 4.
+- Why dead: 2-terminal (2-edge-cut) compositions appear locally capped at 4/3. Counterexample needs non-local structure.

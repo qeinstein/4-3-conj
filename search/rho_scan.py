@@ -12,6 +12,7 @@ done = set()
 if os.path.exists(out):
     done = {l.split('\t')[0] for l in open(out)}
 best = 0
+SERIES = os.environ.get('SERIES') == '1'
 with open(out, "a") as fo:
     for idx, line in iter_vertices(path):
         if idx % step != start or str(idx) in done: continue
@@ -22,7 +23,7 @@ with open(out, "a") as fo:
             if xv != 1: continue
             s, t = e
             E2 = E[:k] + E[k+1:]; x2 = [float(v) for v in x[:k] + x[k+1:]]
-            lb, ub, l = chain.prism_rho(n, E2, x2, s, t)
+            lb, ub, l = chain.prism_rho(n, E2, x2, s, t, series=SERIES)
             rec.append(f"{e[0]}-{e[1]}:{lb:.9f}:{ub:.9f}")
             if lb > best:
                 best = lb; print(f"idx {idx} edge {e} rho {lb:.6f} (ub {ub:.6f})", flush=True)

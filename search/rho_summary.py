@@ -1,4 +1,5 @@
-import sys
+import sys, os
+PFX=os.environ.get('PFX','rho')
 sys.path.insert(0,'search')
 from run_bonndata import parse_boyd, iter_vertices
 for n in sys.argv[1:]:
@@ -7,7 +8,7 @@ for n in sys.argv[1:]:
         _,E,x=parse_boyd(line)
         if all(v==1 for v in x): tours.add(str(i))
     vals=[]
-    for line in open(f'results/rho_v{n}.tsv'):
+    for line in open(f'results/'+PFX+f'_v{n}.tsv'):
         idx,rec=line.rstrip('\n').split('\t')
         if idx in tours or not rec: continue
         for r in rec.split():
