@@ -370,3 +370,8 @@ it 368 best 1.081081 batch-max 1.081081 mean 1.0651 edges~77.4 13s
 it 369 best 1.081081 batch-max 1.081081 mean 1.0660 edges~77.2 13s
 it 370 best 1.081081 batch-max 1.081081 mean 1.0633 edges~76.7 12s
 it 371 best 1.081081 batch-max 1.081081 mean 1.0595 edges~76.1 12s
+it 372 best 1.081081 batch-max 1.081081 mean 1.0641 edges~76.4 12s
+it 373 best 1.081081 batch-max 1.081081 mean 1.0594 edges~76.7 13s
+it 374 best 1.081081 batch-max 1.081081 mean 1.0666 edges~76.3 10s
+it 375 best 1.081081 batch-max 1.081081 mean 1.0594 edges~76.6 11s
+it 376 best 1.081081 batch-max 1.081081 mean 1.0611 edges~76.4 11s

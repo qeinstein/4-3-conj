@@ -88,3 +88,18 @@ families, optfam.py (1+1)-ES maximising OPT/SEP over a family). All numbers floa
   attained with zero length on the hubs (Lemma A equality). Shaped (fractional share s): s=0.3 -> 1.283333, s=0.5 -> 1.25,
   i.e. 4/3 - s/6: IDENTICAL to the discovered 7-cycle hub (hub7, efficiency 7/6). The hypohamiltonian surcharge is
   exactly what the chorded-cycle hub already pays; the hub x vertex is in fact a chorded odd cycle. Dead.
+- Coxeter graph (28 v, cubic, non-Hamiltonian, girth 7) minus a vertex as hub, theta hub graph, rigid limit (n0=54):
+  EXACTLY 4/3 at share 0 (zero hub length), 1.283333 at share 0.3: again hub efficiency 7/6, the same as Petersen-v and
+  hub7. Larger non-Hamiltonian hubs do not raise efficiency; the LP x on them collapses to a 1/2-odd-cycle + 1-chords.
+- Further product families (n=18): l2 product 1.0416 (polish 1.111), 6x3 l_inf 1.0072 (polish 1.178), 9x2 l_inf 1.0154
+  (polish 1.215).
+
+## Summary (agent A, exotic metrics)  — nothing above 4/3, no candidate, gate not needed
+Best per idea (OPT/SEP of the metric; 'polish' = engine-A gap of its SEP point):
+diamond/Laakso (any weights): 1 by theorem (series-parallel => TSP-perfect, CFN85/FN92) | Laakso-of-diamonds-with-rungs
+(still SP): 1 | hyperbolic 1.009 (1.174) | Hamming/Johnson weighted schemes <= 1.05 / 1.0 | metric products: l1 1.082 (1.135),
+l_inf <= 1.015 (1.215), l2 1.042 | Cartesian products of SEP points: prism x K2 = factor gap, prism x K3 = 1 | Euclidean
+points optimised (R^2, n=18) 1.078, l_inf R^3 1.018 | snowflake/truncated prisms: only decrease (best 1.167 / original) |
+superposition of two prisms with permutation: 1.198 (returns to one prism) | random exotic seeds & anti-metric LP
+vertices: <= 1.09 | optimal-face walk from (4,5,5) prism: plateau 1.232558 | l1 metrics: as strong as general at n<=10
+and prism n=12 | hypohamiltonian hubs (Petersen-v, Coxeter-v): rigid limit exactly 4/3, efficiency 7/6 (= hub7).

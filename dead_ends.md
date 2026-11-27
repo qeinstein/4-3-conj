@@ -168,3 +168,13 @@ Format: date — experiment — result — why it died.
 - Mobius-twisted donuts: same as untwisted (one Z2 bit per junction).
 - Law 2P+T(2) <= 4L with RIGID internal arms: bonndata n=7..9 all, n=10 partial, Boyd-Carr squares k=3: max exactly 4.
   TARGET: one gadget with P = 1.5L and T >= 1.05L would give a ring above 4/3.
+
+## 2026-11-27 — Absurd-A: exotic metrics (lit/absurd_A.md, search/absurdA/)
+- Diamond/Laakso graphs: exactly 1 — series-parallel => OPT=SEP for all weights (Cornuejols–Fonlupt–Naddef 1985).
+  TSP-perfect graphs (OPT=SEP for all weights) are characterised by excluded minors incl. the PRISM (Fonlupt–Naddef 1992;
+  Conforti–Fiorini–Pashkovich arXiv:1502.07714) => a counterexample's support must contain a prism-type minor.
+- Hyperbolic sets 1.009, weighted Hamming/Johnson <= 1.05, metric products <= 1.08 (polished <= 1.215), optimised Euclidean
+  1.078, l_inf 1.018, snowflake/truncation lower the ratio, sum of two permuted prisms 1.198 (drifts to one prism),
+  l1 (cut-metric sums) lose nothing vs general, tied SEP face of (4,5,5) prism: all 11 vertices 1.232558 (plateau).
+- Hubs without Hamiltonian port paths (Petersen-v, Coxeter-v): corridor limit exactly 4/3 with zero hub length;
+  share s gives 4/3 - s/6 (same as 7-cycle hub). Any half-integral triangle-port hub averages exactly 4/3 of hub LP.
