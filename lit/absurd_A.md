@@ -59,3 +59,32 @@ families, optfam.py (1+1)-ES maximising OPT/SEP over a family). All numbers floa
 - Worst metrics have large tied SEP-optimal faces; every vertex x' of that face has gap(x') >= the metric's ratio.
   From the (4,5,5) prism metric (n=17, ratio 1.232558): 11 distinct other face vertices (support excess 4-5, values 1/2,1)
   all have gap EXACTLY 1.232558 (engine A). The prism worst metric is a strict local plateau; stopped (slow: ~3 min/vertex).
+
+## 5. More exotic families (optfam (1+1)-ES on OPT/SEP, n=18, HK)  [2026-11-27, resumed after network error]
+- laakso_of_k4t (Laakso level 1, each edge -> diamond with middle rung, 30 free weights): 1.000 always. Consistency check:
+  K4 minus an edge is still series-parallel, so this is SP and = 1 by Cornuejols–Fonlupt–Naddef. More generally graphs
+  are "TSP-perfect" (graphical-TSP polyhedron = cut polyhedron, so ratio 1 for EVERY weighting) iff they exclude a short
+  list of minors (Fonlupt–Naddef, Math. Prog. 53 (1992) 147–172; short proof via Conforti–Fiorini–Pashkovich,
+  arXiv:1502.07714). Fractal graph metrics must contain one of those minors (the prism is one) to have any gap at all.
+- hyp18 (18 points in the hyperbolic plane, radius/clustering params): best ratio 1.0092; its SEP point (excess 4,
+  half-integral) polishes to 1.1739 (engine A). Gromov-hyperbolic = tree-like => near 1, as predicted.
+- truncated prism metrics min(d, M) ((5,5,5) and (4,5,6) prisms, n=18,19): ratio monotone increasing in M; truncation only
+  lowers the gap (jumps between corridors become cheap).
+- 'anti-metric' SEP vertices (x = argmax of the longest-tour LP for exotic metrics, or argmin of a random non-metric
+  cost; then engine A worst metric on supp x), n=18: excess 6-9 half-integral supports, gaps 1.05-1.09. Long-tour LP
+  vertices are dense-ish 'star polygon' supports with many tours: low gaps.
+- weighted metric products on 3x3x2 = 18 points (each factor an arbitrary metric on its 3 or 2 points): l1 (sum) best
+  1.0819 (x excess 5, polishes to 1.1351); l_inf (max) 1.000; l2 ~1.04. Products of small metrics are 'thick' (grids
+  with zigzag tours) -> near 1.
+
+## 6. Hypohamiltonian hubs (Petersen minus a vertex)   [search/absurdA/petersen_hub.py, ph2.py]
+- Idea: hub H = Petersen - v, ports = the 3 former neighbours of v. NO Hamiltonian port-to-port path exists (it would
+  close a Hamiltonian cycle of Petersen), so every 'pair' pattern pays a surcharge — a principled 'forbidden pattern' hub.
+  Hub x = vertices of {deg(port)=1, deg(other)=2, 0<=x<=1} (random objectives; e.g. inner 5-cycle at 1/2 + chord path
+  of 1-edges + stubs).
+- Two hubs + 3 single-edge corridors (n=18, Blanusa-like support, but x != 2/3): gap 1.2000 exactly for all 6 hub-x
+  vertices sampled (engine A, HK).
+- Rigid-corridor limit (rigid.Template, all 1-edges rigid), hub graphs theta (n0=18) and K4 (n0=36): EXACTLY 4/3,
+  attained with zero length on the hubs (Lemma A equality). Shaped (fractional share s): s=0.3 -> 1.283333, s=0.5 -> 1.25,
+  i.e. 4/3 - s/6: IDENTICAL to the discovered 7-cycle hub (hub7, efficiency 7/6). The hypohamiltonian surcharge is
+  exactly what the chorded-cycle hub already pays; the hub x vertex is in fact a chorded odd cycle. Dead.

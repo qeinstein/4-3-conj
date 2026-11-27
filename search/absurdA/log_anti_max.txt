@@ -22,3 +22,14 @@
 {"gen": "lp_pts", "k": 21, "mode": "max", "excess": 0, "xvals": [1.0]}
 {"gen": "ultra_plus_line", "k": 22, "mode": "max", "excess": 0, "xvals": [1.0]}
 {"gen": "two_trees", "k": 23, "mode": "max", "excess": 6, "xvals": [0.5, 1.0], "gap": 1.0882352941176077}
+{"gen": "hyper", "k": 24, "mode": "max", "excess": 9, "xvals": [0.5, 1.0], "gap": 1.0518518518518523}
+{"gen": "sphere_geo", "k": 25, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "snowflake", "k": 26, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "clustered", "k": 27, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "nonsp_graph", "k": 28, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "cut_sum", "k": 29, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "eucl", "k": 30, "mode": "max", "excess": 8, "xvals": [0.5, 1.0], "gap": 1.0649350649450646}
+{"gen": "lp_pts", "k": 31, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "ultra_plus_line", "k": 32, "mode": "max", "excess": 0, "xvals": [1.0]}
+{"gen": "two_trees", "k": 33, "mode": "max", "excess": 0, "xvals": [1.0]}
+Terminated

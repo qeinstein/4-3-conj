@@ -39,3 +39,32 @@ so a twist is invisible. Worst lengths k=5: horizontal edges 1, vertical 0, ONE 
 Ring-of-bundles algebra: per unit, odd option 3a + w, even option 2a + 2w, LP 2a + w -> exactly 4/3 at a = w; the ring
 saves one unit (break) -> (4k-6)/(3k-4). General ring of series gadgets: min(sum P, sum T) <= (2 sum P + sum T)/3 <=
 4/3 sum L as soon as every piece obeys law 2' (2P + T <= 4L). So a ring needs a law-2' violator, nothing else.
+
+## B3. RIGID-LIMIT law test of 2-terminal gadgets (new: earlier law scans were non-rigid / s4-subdivided)
+search/absurdB/gadget_law.py. Gadget = SEP vertex minus an x=1 edge s-t; every other x=1 edge is a rigid arm.
+P = Hamiltonian s-t pass, T = connected closed cover, T2 = closed cover with components at s or t (exact MILP
+oracles with an auxiliary vertex z joined to s,t: P -> z-edges fixed 1; T2 -> z-edges in {0,2}; T -> no z), then
+rho2 = max_l min(2P+T2)/L and rho2' = max_l min(2P+T)/L by row generation (in-out stabilised), lb = ub.
+Why it matters: rho2 > 4 => prism of 3 copies beats 4/3; rho2' > 4 => ring of copies + arms beats 4/3 (B2 algebra);
+both laws => every bridgeless cubic hub graph of copies <= 4/3 (ideation_2 0.2). Rigid stretching can only raise the
+values, and gadgets of n = 9,10 vertices in the rigid limit lead to composites of 30-40+ vertices (no exhaustive cover).
+Also: Boyd-Carr square gadgets (search/absurdB/square_gadgets.py): k squares (theta=1/2), s and t two ports, all other
+ports matched by rigid arms between different squares, WL-dedup, SEP-checked after closing s-t.
+Ring/law picture (own): the tight gadgets lie on the line 2P + T = 4L between the ARM (P=L, T=2L) and the 2-ARM CYCLE
+(P=1.5L, T=L, = path-TSP 3/2 example in rigid form); series, parallel and ring compositions of on-line pieces stay ON
+the line exactly (checked algebraically for parallel: 2P+T2 = 8 - 2P_h + 2min(P_h, 4-2P_h) = 8 for P_h <= 4/3).
+A single gadget with P = 1.5L and T >= 1.05L would already give a ring > 4/3 (with arms). Crossed-square middle hub
+(two 2-arm cycles in series through a square whose cheap matching pairs the two left ports): exactly ON the line
+(P = 6a+w, T = 4a+2w, L = 4a+w), because it is a series composition (cycle | value-1 connection | cycle).
+Results so far (all lb = ub):
+| set | gadgets | max rho2 (2P+T2) | max rho2' (2P+T) |
+|---|---|---|---|
+| bonndata n=7 | 7 | 4 | 4 |
+| bonndata n=8 | 47 | 4 | 4 |
+| bonndata n=9 | 231 | 4 | 4 (77 gadgets exactly 4) |
+| bonndata n=10 (partial, ~204 of ~1900) | 204 | 4 | 4 |
+| square gadgets k=3 (11 classes) | 11 | 3.6 | 4 |
+| square gadgets k=4 (85 SEP classes) | running | | |
+Rigid stretching lifts many fractional gadgets from < 4 (non-rigid: 3.25..3.67) to EXACTLY 4, never above.
+Still running at handback: search/absurdB/out/law_rigid_10_{0,1}.tsv, out/sqg_k4.tsv (logs out/law_a.log,
+out/law_b.log, out/sqg_k4.log). gadget_law.py has EVEN_DENOM=1 filter ready for n=11 (B0: odd denominators useless).

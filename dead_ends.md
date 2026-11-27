@@ -160,3 +160,11 @@ Format: date — experiment — result — why it died.
 
 ## 2026-11-27 — Long ladder prisms with twisted (matching) hubs, exact (search/ladder_galg.py, gadget algebra)
 - s=4: 6/5, s=8: 34/27, s=16: 22/17 for every twist tried  =>  gap = 4/3 - 2/(3(s+1)) -> 4/3 from below; twist-independent.
+
+## 2026-11-27 — Absurd-B: exotic LP points (lit/absurd_B.md, search/absurdB/)
+- PROVED: odd denominators can't reach 4/3 (all integer cuts even, no 3-arm cuts; Lemma A T-join empty). Scans agree:
+  max denominator 3 -> <= 6/5, denominators 5,7 -> <= 1.25. Only even (1/2-type) denominators reach 4/3.
+- Symmetric cubic supports (GP(9,2),(9,4),(10,3),(11,2), flower snarks J5,J7): 1.09-1.20, falling with size.
+- Mobius-twisted donuts: same as untwisted (one Z2 bit per junction).
+- Law 2P+T(2) <= 4L with RIGID internal arms: bonndata n=7..9 all, n=10 partial, Boyd-Carr squares k=3: max exactly 4.
+  TARGET: one gadget with P = 1.5L and T >= 1.05L would give a ring above 4/3.

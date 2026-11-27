@@ -142,6 +142,10 @@ if __name__ == '__main__':
             x = [float(v) for v in x]
             if all(v == 1 for v in x):
                 continue
+            if os.environ.get('EVEN_DENOM'):
+                from fractions import Fraction
+                if max(Fraction(v).limit_denominator(100).denominator for v in x) % 2:
+                    continue
             rec = []
             for k, (e, xv) in enumerate(zip(E, x)):
                 if xv != 1:

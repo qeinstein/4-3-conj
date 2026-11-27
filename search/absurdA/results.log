@@ -9,3 +9,21 @@ product prism111 x K3: n=18 gap>=1.000000
 prism_l1 3,3,3 n=12: l1 1.200000 ub 1.200000 general 1.200000
 {"name": "laakso_of_k4t_best_s1", "n": 18, "sep": 2.225602569391106, "opt": 2.225602569391106, "ratio": 1.0, "supp": 0, "xvals": [1.0], "polish": 1.0000000000000002, "time": 2.5}
 {"name": "hyp18_best_s1", "n": 18, "sep": 5.385575222981677, "opt": 5.435178585005817, "ratio": 1.0092104111390867, "supp": 4, "xvals": [0.5, 1.0], "polish": 1.1739130434822622, "time": 61.2}
+petersen_hub k=0 seed=1 n=18 gap 1.200000
+petersen_hub k=0 seed=2 n=18 gap 1.200000
+petersen_hub k=0 seed=3 n=18 gap 1.200000
+{"name": "prod332_sum_best_s1", "n": 18, "sep": 15.204024034298694, "opt": 16.44868702337109, "ratio": 1.0818640503503918, "supp": 5, "xvals": [0.5, 1.0], "polish": 1.1351351351570855, "time": 67.9}
+petersen_hub k=0 seed=4 n=18 gap 1.200000
+petersen_hub k=0 seed=5 n=18 gap 1.200000
+petersen_hub k=0 seed=6 n=18 gap 1.200000
+petersen_hub k=0 seed=7 n=18 gap 1.200000
+{"name": "prod332_max_best_s1", "n": 18, "sep": 13.871250827068025, "opt": 13.871250827068028, "ratio": 1.0000000000000002, "supp": 0, "xvals": [1.0], "polish": 1.0000000000000002, "time": 1.2}
+ph2 K=theta seed=1 allrigid=False gap 1.333333 hubx=(-0.0, 1.0, -0.0, 1.0, 1.0, 1.0, 1.0, 0.5, 0.5, 0.5, 0.5, 0.5)
+ph2 K=theta seed=1 allrigid=True gap 1.333333 hubx=(-0.0, 1.0, -0.0, 1.0, 1.0, 1.0, 1.0, 0.5, 0.5, 0.5, 0.5, 0.5)
+ph2 K=theta seed=2 allrigid=False gap 1.333333 hubx=(-0.0, 1.0, 0.5, 1.0, 1.0, 0.5, 0.5, -0.0, 0.5, 1.0, 1.0, 0.5)
+ph2 K=theta seed=2 allrigid=True gap 1.333333 hubx=(-0.0, 1.0, 0.5, 1.0, 1.0, 0.5, 0.5, -0.0, 0.5, 1.0, 1.0, 0.5)
+{"name": "prod332_l2_best_s1", "n": 18, "sep": 21.836267272043496, "opt": 22.74354170342128, "ratio": 1.0415489708050674, "supp": 15, "xvals": [0.25, 0.5, 1.0], "polish": 1.1111111111361023, "time": 72.0}
+ph3 G=coxeter K=theta seed=1 share=0.0 gap 1.333333 ub 1.333333 xvals=[0.0, 0.5, 1.0]
+{"name": "prod63_max_best_s1", "n": 18, "sep": 7.51779108282041, "opt": 7.571856814927636, "ratio": 1.007191704519533, "supp": 3, "xvals": [0.5, 1.0], "polish": 1.1778656126482216, "time": 33.3}
+{"name": "prod92_max_best_s1", "n": 18, "sep": 3.0269535067973736, "opt": 3.0735263540139277, "ratio": 1.0153860464364481, "supp": 3, "xvals": [0.5, 1.0], "polish": 1.215053763440861, "time": 31.1}
+ph3 G=coxeter K=theta seed=1 share=0.3 gap 1.283333 ub 1.283333 xvals=[0.0, 0.5, 1.0]

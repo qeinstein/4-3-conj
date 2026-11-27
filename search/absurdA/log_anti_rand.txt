@@ -1,0 +1,1 @@
+{"gen": "eucl", "k": 0, "mode": "rand", "excess": 0, "xvals": [1.0]}
