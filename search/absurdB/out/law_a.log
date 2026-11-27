@@ -1,2 +1,4 @@
 idx 2 edge (0, 7) law2 4.000000 (ub 4.000000) 2s
 idx 2 edge (0, 7) law2p 4.000000 (ub 4.000000) 2s
+best [4.0, 4.0] 3257s
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

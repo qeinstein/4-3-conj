@@ -84,15 +84,23 @@ class Gadget:
     def values(self, l):
         return {k: self.oracle(l, k) for k in ('P', 'T', 'T2')}
 
-    def maximize(self, a=(2, 1, 0), b=None, beta=0.0, mu=0.0, max_iter=400, tol=1e-7, init=None):
-        """max_l a.(P,T,T2) + mu*min(0, b.(P,T,T2) - beta), x.l = 1.  Returns (lb, ub, l_best, vals_best)."""
+    def maximize(self, a=(2, 1, 0), b=None, beta=0.0, mu=0.0, max_iter=400, tol=1e-7, init=None, share=0.0, floor=0.0):
+        """max_l a.(P,T,T2) + mu*min(0, b.(P,T,T2) - beta), x.l = 1, sum_{non-rigid} x_f l_f >= share.
+        Returns (lb, ub, l_best, vals_best)."""
         a = np.asarray(a, float)
         bvec = np.zeros(3) if b is None else np.asarray(b, float)
         keys = ('P', 'T', 'T2')
         need = [k for i, k in enumerate(keys) if a[i] != 0 or (mu and bvec[i] != 0)]
         m = self.m
         rows = {k: [] for k in keys}
-        ln = np.ones(m) / self.x.sum() if init is None else np.asarray(init, float) / (self.x @ init)
+        fr = np.array([0.0 if e in self.rigid else 1.0 for e in range(m)]) * self.x
+        ln = np.ones(m) if init is None else np.asarray(init, float)
+        ln = ln / (self.x @ ln)
+        if share > 0 and fr @ ln < share - 1e-9:
+            ln = ln + fr * (1.0 if fr.sum() == 0 else 1e3)
+            ln = ln / (self.x @ ln)
+        if floor > 0:
+            ln = floor / self.x.sum() + (1 - floor) * ln
         best, bl, bv = -np.inf, None, None
         ub = np.inf
         lq = ln
@@ -114,8 +122,10 @@ class Gadget:
                     row = np.zeros(nv); row[:m] = -r; row[m + i] = 1; A.append(row); bb.append(0.0)
             if mu:
                 row = np.zeros(nv); row[m + 3] = 1; row[m:m + 3] = -bvec; A.append(row); bb.append(-beta)
+            if share > 0:
+                row = np.zeros(nv); row[:m] = -fr; A.append(row); bb.append(-share)
             cobj = np.zeros(nv); cobj[m:m + 3] = -a; cobj[m + 3] = -mu
-            bnds = [(0, None)] * m + [(None if k in need else 0, None if k in need else 0) for k in keys] + \
+            bnds = [(floor / self.x.sum(), None)] * m + [(None if k in need else 0, None if k in need else 0) for k in keys] + \
                    [(None, 0) if mu else (0, 0)]
             # bound the unused / initial vars to keep the LP bounded
             for i, k in enumerate(keys):

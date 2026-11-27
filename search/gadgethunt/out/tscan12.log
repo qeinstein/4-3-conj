@@ -1,0 +1,11 @@
+idx 1 edge (0, 6) law2p 4.000000 (ub 4.000000) 0s
+idx 1 edge (0, 6) law2 3.600000 (ub 3.600000) 0s
+idx 1 edge (0, 6) PT1 1.200000 (ub 1.200000) 0s
+idx 1 edge (0, 6) s50 4.000000 (ub 4.000000) 0s
+idx 1 edge (2, 9) PT1 1.250000 (ub 1.250000) 1s
+idx 4 edge (0, 6) law2 3.818182 (ub 3.818182) 4s
+idx 4 edge (0, 6) PT1 1.272727 (ub 1.272727) 4s
+idx 4 edge (4, 11) PT1 1.375000 (ub 1.375000) 6s
+idx 43 edge (0, 7) law2 4.000000 (ub 4.000000) 80s
+idx 43 edge (1, 6) PT1 1.500000 (ub 1.500000) 80s
+best {'law2p': 4.0, 'law2': 3.999999999999999, 'PT1': 1.5, 's50': 4.0} primitive 301 447s

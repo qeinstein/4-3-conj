@@ -1,0 +1,4 @@
+idx 0 edge (0, 2) law2p 4.000000 (ub 4.000000) 0s
+idx 0 edge (0, 2) law2 3.600000 (ub 3.600000) 0s
+idx 0 edge (5, 7) law2 4.000000 (ub 4.000000) 1s
+best {'law2p': 4.0, 'law2': 4.0} 3240s
