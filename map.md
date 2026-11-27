@@ -99,3 +99,7 @@ Our liftings and their seed conditions:
   zero-length-rung parallel ladder (seeded by t14 #69 (0,6)) achieves exact interior slope 4 - 2/k -> 4.0 while
   satisfying 2P + T <= 4L. Half-integral path-LP gadgets have only integer cuts; non-half-integral narrow-cut chains
   (cuts 4/3, 3/2, 5/3) and sampled v12/hi13/hi14 gadgets still obey 2P + T <= 4L and P <= 1.5L.
+- Wave 2 constraints (lit/wave2_results.md): 3-terminal Connected Hub Law sum c_conn <= 4L_H holds across 1,129 unique
+  hubs (v8..v12, t12, t14); exact directional derivatives at 39 4/3-tight instances all <= 4/3 (6-prism = 1.0);
+  path-LP jumping narrow-cut chains & CEM (up to 10 narrow cuts, 6 jumps) stay <= 4L on 2P+T / 2P+T2 and <= 1.25L
+  non-rigid P; non-prism skew 4-port gluing at frac_share >= 0.35 caps at 14/11.

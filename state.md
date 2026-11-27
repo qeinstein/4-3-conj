@@ -83,5 +83,13 @@ Wave 1 (2026-11-27) COMPLETE:
   parallel ladder gives 4 - 2/k -> 4.0 (still law2p<=4). Narrow-cut chains + v12 (800 of 21,545) + hi13/14 non-cubic
   (400 each): max law2p = 4.0, Pmax = 1.5.
 - facets & jkw_core (lit/interior_and_facets.md): binested/GDP/cut-metric ascent <= 26/21; 25 4-reg cores lb <= 1.00.
-Running: nothing (handing back for Wave 2 planning).
-Open leads: path-TSP > 3/2 gadget; non-template GTSP facets; multi-piece/non-local D_A cap D_B = empty without hidden prisms; genuine coexistence of positive fractional length + parity tightness.
+Wave 2 (2026-11-27) COMPLETE (lit/wave2_results.md):
+- 3-hub law & directional derivatives (search/wave2_hubs/): 1,129 unique 3-hubs max H_conn=H_conn_f50=H_mix=4.0;
+  39 4/3-tight instances exact dir_deriv <= 4/3 (6-prism = 1.0).
+- Path-TSP jumping narrow cuts (search/wave2_path/): 34 chains + n=14,16 NHI CEM (up to 10 narrow cuts, 6 jumps):
+  max law2p=4.0, law2=4.0, Pmax=1.5, P_nonrigid=1.25.
+- Non-prism skew4 (search/skew4/scan_nonprism.py): 595 complementary pairs across 7 skew types, min_frac_share=0.35:
+  max 14/11 = 1.272727 (f35 and f00, frac_share=0.4545).
+- Uncovered NHI n=17..19 (search/wave2_n17_19/): 63 lifted v12 points (max 8/7 = 1.142857) + evo n=17,18 (max 1.0957).
+Running: nothing (handing back for Wave 3 planning).
+Open leads: non-template GTSP facets; true 2D/toroidal / high-connectivity fractional structures without small cuts; deeper non-half-integral vertices at n=17,18 (exact enumeration / cutting planes) and path-TSP gap > 3/2.

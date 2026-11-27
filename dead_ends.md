@@ -224,3 +224,15 @@ violator among n0=16 cubic half-integral template gadgets. Dead end for this cla
 - Exact metric closure + TT evaluation (calibrated to 11/10, 7/6, 11/9): binested 3x3x2..3x3x3 all 1.0; K4 bipartition 7/6;
   prism degenerate bipartition 10/9; K4 ladder GDP 17/16; cut-metric ascent from 3-path stayed at 11/9 (n=15) and 26/21 (n=18).
 - 25 JKW 4-regular x=1/2 cores (n=15..30, circulants, random 4EC, L(Petersen), L(J5), C5xC4, C5xC5): all lb <= 1.0000.
+
+## 2026-11-27 — Wave 2: 3-Hubs, Directional Derivatives, Jumping Narrow Cuts, Non-Prism Skew4, & n=17..19 (lit/wave2_results.md)
+- 3-terminal connected hub law (search/wave2_hubs/hub_conn_law.py): 1,129 unique 3-hubs from vertices8..12 + t12 + t14:
+  max H_conn = 4.000000, max H_conn_f50 = 4.000000, max H_mix = 4.000000 (NHI hubs hit 4.0 at fs=1.0, never > 4).
+- Exact directional derivatives at 4/3-tight points (dir_deriv.py): 39 instances (g18, t12#104, t14#388, coupled high-H_conn
+  / NHI hubs): max dir_deriv = 1.333333 (6-prism itself has dir_deriv = 1.0). Zero perturbation escape from 4/3.
+- Non-half-integral path-TSP with jumping narrow cuts (search/wave2_path/): 34 explicit jumping chains + path_cem at n=14,16
+  (up to 10 narrow cuts, 6 jumping edges crossing up to 7 cuts): max law2p=4.0, law2=4.0, Pmax=1.5, P_nonrigid=1.25.
+- Non-prism skew 4-port complementary gluing (search/skew4/scan_nonprism.py): 595 pairs across 7 skew port types with
+  hidden-prism filtering and min_frac_share=0.35: max 14/11 = 1.272727 (f35 and f00, frac_share=0.4545).
+- Uncovered general NHI n=17..19 (search/wave2_n17_19/): 63 lifted prism-free v12 points (lcm=3..6, max 8/7 = 1.142857)
+  + anti-prism evo at n=17,18 (best_clean 1.0957 / 1.0547).

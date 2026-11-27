@@ -245,13 +245,30 @@ def glued_min_tour(pA, pB, perm, pweights, lA, lB, lP):
     return best, best_row
 
 
-def gap(pA, pB, perm, pweights, max_iter=400, tol=1e-7):
+def gap(pA, pB, perm, pweights, max_iter=400, tol=1e-7, min_frac_share=0.0):
     """Exact rigid-limit gap of A +_perm B by row generation."""
     x_all = np.concatenate([pA.x, pB.x, np.asarray(pweights, float)])
     m = len(x_all)
     mA, mB = pA.m, pB.m
+    is_rig = np.zeros(m, dtype=bool)
+    for i in pA.rigid:
+        is_rig[i] = True
+    for i in pB.rigid:
+        is_rig[mA + i] = True
+    for i, w in enumerate(pweights):
+        if w > 1.0 - 1e-7:
+            is_rig[mA + mB + i] = True
+    fr = np.where(is_rig, 0.0, x_all)
+    ar = np.where(is_rig, x_all, 0.0)
+
     rows = []
-    l = np.ones(m) / x_all.sum()
+    if min_frac_share > 0 and fr.sum() > 0:
+        if ar.sum() > 0:
+            l = np.where(fr > 0, min_frac_share / fr.sum(), (1.0 - min_frac_share) / ar.sum())
+        else:
+            l = np.where(fr > 0, 1.0 / fr.sum(), 0.0)
+    else:
+        l = np.ones(m) / x_all.sum()
     best_lb, l_best = 0.0, l.copy()
     ub = np.inf
     alpha = 0.5
@@ -259,11 +276,15 @@ def gap(pA, pB, perm, pweights, max_iter=400, tol=1e-7):
     for it in range(max_iter):
         v, row = glued_min_tour(pA, pB, perm, pweights, l_eval[:mA], l_eval[mA:mA + mB], l_eval[mA + mB:])
         rows.append(row)
-        if v > best_lb:
+        feasible = (min_frac_share <= 0) or (fr @ l_eval >= min_frac_share - 1e-7)
+        if feasible and v > best_lb:
             best_lb, l_best = v, l_eval.copy()
         R = np.array(rows)
         Aub = np.hstack([-R, np.ones((len(rows), 1))])
         bub = np.zeros(len(rows))
+        if min_frac_share > 0 and fr.sum() > 0:
+            Aub = np.vstack([Aub, np.r_[-fr, 0.0][None, :]])
+            bub = np.r_[bub, -min_frac_share]
         Aeq = np.hstack([x_all, [0.0]])[None, :]
         res = linprog(np.r_[np.zeros(m), -1.0], A_ub=Aub, b_ub=bub, A_eq=Aeq, b_eq=[1.0],
                       bounds=[(0, None)] * m + [(None, None)], method='highs')
