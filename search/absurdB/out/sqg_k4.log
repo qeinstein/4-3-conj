@@ -1,3 +1,9 @@
 85 cases
 case 0 t=2 law2 3.000000 2s
 case 0 t=2 law2p 4.000000 2s
+case 1 t=2 law2 3.600000 15s
+case 13 t=4 law2 3.750000 85s
+case 56 t=4 law2 4.000000 299s
+best [4.0, 4.0] 400s
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

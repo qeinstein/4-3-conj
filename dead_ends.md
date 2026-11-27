@@ -178,3 +178,4 @@ Format: date — experiment — result — why it died.
   l1 (cut-metric sums) lose nothing vs general, tied SEP face of (4,5,5) prism: all 11 vertices 1.232558 (plateau).
 - Hubs without Hamiltonian port paths (Petersen-v, Coxeter-v): corridor limit exactly 4/3 with zero hub length;
   share s gives 4/3 - s/6 (same as 7-cycle hub). Any half-integral triangle-port hub averages exactly 4/3 of hub LP.
+- Absurd-B update: Boyd-Carr square gadgets k=4 COMPLETE (all 85 SEP classes, rigid arms): max 2P+T2 = 2P+T = 4 exactly.
