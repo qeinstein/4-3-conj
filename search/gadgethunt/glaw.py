@@ -84,7 +84,7 @@ class Gadget:
     def values(self, l):
         return {k: self.oracle(l, k) for k in ('P', 'T', 'T2')}
 
-    def maximize(self, a=(2, 1, 0), b=None, beta=0.0, mu=0.0, max_iter=400, tol=1e-7, init=None, share=0.0, floor=0.0):
+    def maximize(self, a=(2, 1, 0), b=None, beta=0.0, mu=0.0, max_iter=400, tol=1e-7, init=None, share=0.0, floor=0.0, share_mask=None):
         """max_l a.(P,T,T2) + mu*min(0, b.(P,T,T2) - beta), x.l = 1, sum_{non-rigid} x_f l_f >= share.
         Returns (lb, ub, l_best, vals_best)."""
         a = np.asarray(a, float)
@@ -94,6 +94,8 @@ class Gadget:
         m = self.m
         rows = {k: [] for k in keys}
         fr = np.array([0.0 if e in self.rigid else 1.0 for e in range(m)]) * self.x
+        if share_mask is not None:
+            fr = np.asarray(share_mask, float) * self.x
         ln = np.ones(m) if init is None else np.asarray(init, float)
         ln = ln / (self.x @ ln)
         if share > 0 and fr @ ln < share - 1e-9:

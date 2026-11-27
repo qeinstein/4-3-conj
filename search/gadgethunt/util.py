@@ -85,3 +85,48 @@ def read_templates(path):
         M = set(map(int, c.split()))
         x = [1.0 if i in M else 0.5 for i in range(len(E))]
         yield n0, E, x
+
+
+def series_cuts(g, tol=1e-7):
+    """Nontrivial s-t cuts of x-value <= 1 in the gadget (series decompositions).  Nontrivial = both sides contain
+    >= 2 'real' non-terminal vertices (not interior vertices of x=1 paths).  Returns list of sides (vertex sets)."""
+    n, E, x, s, t = g.n, g.E, g.x, g.s, g.t
+    deg1 = np.zeros(n, int)
+    for (a, b), v in zip(E, x):
+        if v > 1 - tol:
+            deg1[a] += 1; deg1[b] += 1
+    real = np.array([(deg1[v] < 2 and v not in (s, t)) for v in range(n)])
+    others = [v for v in range(n) if v not in (s, t)]
+    k = len(others)
+    masks = np.arange(1 << k, dtype=np.int64)
+    side = np.zeros((1 << k, n), bool)
+    for i, v in enumerate(others):
+        side[:, v] = (masks >> i) & 1
+    side[:, s] = True
+    val = np.zeros(1 << k)
+    for (a, b), v in zip(E, x):
+        val += v * (side[:, a] != side[:, b])
+    rs = (side & real).sum(1)
+    rt = real.sum() - rs
+    hit = np.where((val <= 1 + tol) & (rs >= 2) & (rt >= 2))[0]
+    return [set(np.where(side[h])[0].tolist()) for h in hit[:5]]
+
+
+def interior_mask(g, tol=1e-7):
+    """1 for fractional edges crossing NO s-t cut of x-value 1 (incl. delta(s), delta(t)); such cuts are series
+    joints, length on them is the (on-line) path corner."""
+    n, E, x, s, t = g.n, g.E, g.x, g.s, g.t
+    others = [v for v in range(n) if v not in (s, t)]
+    k = len(others)
+    masks = np.arange(1 << k, dtype=np.int64)
+    side = np.zeros((1 << k, n), bool)
+    for i, v in enumerate(others):
+        side[:, v] = (masks >> i) & 1
+    side[:, s] = True
+    cr = np.zeros((1 << k, len(E)), bool)
+    val = np.zeros(1 << k)
+    for j, ((a, b), v) in enumerate(zip(E, x)):
+        cr[:, j] = side[:, a] != side[:, b]
+        val += v * cr[:, j]
+    narrow = cr[val <= 1 + tol].any(0)
+    return np.array([0.0 if (narrow[j] or x[j] > 1 - tol) else 1.0 for j in range(len(E))])

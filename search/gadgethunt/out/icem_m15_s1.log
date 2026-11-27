@@ -1,0 +1,9 @@
+start m=15 batch=30 seed=1 mode=mix pool=2085 score=interior 1.25 0.1
+it 0 best 3.88000 batch-max 3.88000 mean -1.023 uniq 30 corner 14 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 1 best 3.88000 batch-max 3.88000 mean 1.576 uniq 57 corner 31 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 5s
+it 2 best 3.92000 batch-max 3.92000 mean -1.348 uniq 85 corner 41 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 3 best 3.92000 batch-max 3.91667 mean 2.458 uniq 108 corner 48 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 4 best 3.92727 batch-max 3.92727 mean 3.253 uniq 128 corner 60 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 5 best 3.92727 batch-max 3.92000 mean 3.326 uniq 147 corner 72 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 6 best 3.92727 batch-max 3.92000 mean 2.470 uniq 165 corner 81 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 7 best 3.93333 batch-max 3.93333 mean 3.730 uniq 178 corner 90 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s

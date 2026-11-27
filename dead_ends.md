@@ -184,3 +184,10 @@ Format: date — experiment — result — why it died.
 - Absurd-B rigid law scans n=10 (all 461 vertex records): max 2P+T2 = 2P+T = 4 exactly.
 - Gadget hunt: scan of all n=11 gadgets: law2, law2p max 4.0. Targeted/learned searches m=12 (301 primitive gadgets),
   m=14 (2972 primitive): laws max 4.0; best P/L with T >= L = 1.5 exactly (antipodal-cycle corner; never beyond).
+
+## 2026-11-27 — Primitive-gadget hunt (lit/gadget_hunt.md, search/gadgethunt/; fast exact oracle joracle.c)
+- ~104k rigid-arm gadgets exact (lb=ub): all n=11 bonndata (24,135), all primitive cubic templates n0=12,14 (20,342),
+  11% of n0=16 (32,533), corner CEM m=14..18 (17,022 vertices): max 2P+T = max 2P+T2 = 4 exactly.
+- Corner P >= 1.5L: max T = max T2 = L exactly; requires zero fractional length (Lemma A regime).
+- SHARPER EMPIRICAL LAW: 2P+T <= 4 L_rigid + 4 L_narrow + 3.5 L_interior (interior = fractional edges crossing no
+  x-value-1 s-t cut); max(2P+T) = 4 - sigma/2 at interior share sigma. Violator needs interior fractional edges paid > 4.

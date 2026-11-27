@@ -1,0 +1,279 @@
+start m=16 batch=30 seed=1 mode=mix pool=2085
+it 0 best 0.74083 batch-max 0.74083 mean -3.162 uniq 30 corner 14 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 1 best 0.74083 batch-max 0.74083 mean -3.327 uniq 60 corner 29 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 2 best 0.74083 batch-max 0.73917 mean -1.952 uniq 88 corner 48 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 3 best 0.74083 batch-max 0.73917 mean -3.346 uniq 116 corner 60 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 4 best 0.75250 batch-max 0.75250 mean -1.699 uniq 143 corner 78 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 5 best 0.75250 batch-max 0.74083 mean -1.760 uniq 166 corner 90 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 6 best 0.75250 batch-max 0.74083 mean 0.110 uniq 192 corner 109 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 7 best 0.75250 batch-max 0.74083 mean -0.790 uniq 214 corner 123 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 8 best 0.75250 batch-max 0.73917 mean -1.653 uniq 239 corner 141 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 9 best 0.75250 batch-max 0.74083 mean -1.601 uniq 263 corner 151 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 10 best 0.75250 batch-max 0.74222 mean -0.350 uniq 279 corner 164 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 11 best 0.75250 batch-max 0.74083 mean -0.451 uniq 296 corner 175 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 12 best 0.75250 batch-max 0.75250 mean -1.072 uniq 310 corner 184 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 13 best 0.75250 batch-max 0.74083 mean -0.064 uniq 328 corner 198 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 5s
+it 14 best 0.75250 batch-max 0.74083 mean 0.568 uniq 340 corner 207 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 6s
+it 15 best 0.75250 batch-max 0.74083 mean 0.366 uniq 351 corner 216 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 16 best 0.75250 batch-max 0.74083 mean 0.729 uniq 358 corner 223 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 17 best 0.75250 batch-max 0.74083 mean 0.603 uniq 367 corner 230 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 18 best 0.75250 batch-max 0.74667 mean 0.724 uniq 374 corner 237 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 19 best 0.75250 batch-max 0.74733 mean 0.720 uniq 379 corner 242 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 20 best 0.75250 batch-max 0.74733 mean 0.729 uniq 382 corner 245 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+restart
+it 21 best 0.75250 batch-max 0.69917 mean -0.917 uniq 388 corner 246 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 22 best 0.75250 batch-max 0.69917 mean -0.594 uniq 389 corner 246 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 23 best 0.75250 batch-max 0.69917 mean -0.918 uniq 390 corner 247 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 24 best 0.75250 batch-max 0.69917 mean -0.594 uniq 390 corner 247 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 25 best 0.75250 batch-max 0.69917 mean 0.053 uniq 390 corner 247 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 26 best 0.75250 batch-max 0.69917 mean -1.241 uniq 391 corner 248 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 27 best 0.75250 batch-max 0.69917 mean 0.053 uniq 391 corner 248 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 28 best 0.75250 batch-max 0.69917 mean 0.053 uniq 391 corner 248 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+restart
+it 29 best 0.75250 batch-max 0.73917 mean -5.573 uniq 420 corner 257 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 30 best 0.75250 batch-max 0.73000 mean -4.235 uniq 449 corner 271 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 31 best 0.75250 batch-max 0.73917 mean -5.335 uniq 479 corner 280 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 32 best 0.75250 batch-max 0.73000 mean -5.510 uniq 504 corner 290 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 33 best 0.75250 batch-max 0.73917 mean -3.517 uniq 529 corner 306 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 34 best 0.75250 batch-max 0.73917 mean -3.315 uniq 552 corner 319 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 35 best 0.75250 batch-max 0.73917 mean -1.333 uniq 574 corner 335 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 36 best 0.75250 batch-max 0.73917 mean -4.285 uniq 591 corner 345 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+restart
+it 37 best 0.75250 batch-max 0.73917 mean -5.407 uniq 620 corner 353 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 38 best 0.75250 batch-max 0.71917 mean -5.062 uniq 646 corner 362 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 39 best 0.75250 batch-max 0.73917 mean -4.658 uniq 674 corner 374 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 40 best 0.75250 batch-max 0.73917 mean -3.222 uniq 699 corner 390 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 5s
+it 41 best 0.75250 batch-max 0.73917 mean -4.328 uniq 723 corner 401 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 5s
+it 42 best 0.75250 batch-max 0.73917 mean -2.343 uniq 747 corner 418 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 43 best 0.75250 batch-max 0.73917 mean -2.245 uniq 769 corner 436 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 44 best 0.75250 batch-max 0.73917 mean -0.614 uniq 789 corner 455 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+restart
+it 45 best 0.75250 batch-max 0.67917 mean -2.560 uniq 796 corner 457 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 46 best 0.75250 batch-max 0.65917 mean -0.951 uniq 798 corner 458 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 47 best 0.75250 batch-max 0.65917 mean 0.659 uniq 798 corner 458 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 48 best 0.75250 batch-max 0.65917 mean -1.917 uniq 799 corner 458 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 49 best 0.75250 batch-max 0.65917 mean 0.659 uniq 799 corner 458 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 50 best 0.75250 batch-max 0.65917 mean 0.015 uniq 799 corner 458 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 51 best 0.75250 batch-max 0.65917 mean 0.015 uniq 799 corner 458 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 52 best 0.75250 batch-max 0.65917 mean 0.659 uniq 799 corner 458 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+restart
+it 53 best 0.75250 batch-max 0.65917 mean -0.629 uniq 803 corner 459 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 54 best 0.75250 batch-max 0.65917 mean -1.917 uniq 807 corner 459 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 55 best 0.75250 batch-max 0.65917 mean -0.307 uniq 807 corner 459 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 56 best 0.75250 batch-max 0.65917 mean -0.307 uniq 807 corner 459 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 57 best 0.75250 batch-max 0.69917 mean 0.339 uniq 808 corner 460 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 58 best 0.75250 batch-max 0.65917 mean 0.337 uniq 809 corner 460 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 59 best 0.75250 batch-max 0.65917 mean 0.015 uniq 809 corner 460 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 60 best 0.75250 batch-max 0.65917 mean 0.337 uniq 810 corner 460 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+restart
+it 61 best 0.75250 batch-max 0.69000 mean -6.709 uniq 839 corner 463 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 62 best 0.75250 batch-max 0.71167 mean -5.774 uniq 864 corner 469 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 63 best 0.75250 batch-max 0.73000 mean -5.807 uniq 889 corner 473 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 64 best 0.75250 batch-max 0.59833 mean -7.810 uniq 909 corner 475 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 65 best 0.75250 batch-max 0.68917 mean -5.835 uniq 934 corner 480 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 66 best 0.75250 batch-max 0.73167 mean -5.778 uniq 956 corner 486 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 67 best 0.75250 batch-max 0.73000 mean -5.414 uniq 974 corner 492 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 68 best 0.77333 batch-max 0.77333 mean -3.882 uniq 992 corner 501 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 69 best 0.77333 batch-max 0.73167 mean -4.434 uniq 1009 corner 510 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 70 best 0.77333 batch-max 0.75333 mean -3.609 uniq 1027 corner 517 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 71 best 0.77333 batch-max 0.73000 mean -2.713 uniq 1042 corner 526 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 72 best 0.77333 batch-max 0.75167 mean -1.887 uniq 1059 corner 536 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 73 best 0.77333 batch-max 0.73000 mean -0.707 uniq 1070 corner 544 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 74 best 0.77333 batch-max 0.73000 mean -2.891 uniq 1079 corner 549 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 75 best 0.77333 batch-max 0.75167 mean -1.231 uniq 1087 corner 555 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 76 best 0.77333 batch-max 0.73000 mean -1.353 uniq 1091 corner 557 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+restart
+it 77 best 0.77333 batch-max 0.68250 mean -5.830 uniq 1121 corner 561 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 78 best 0.77333 batch-max 0.67917 mean -5.917 uniq 1146 corner 568 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 79 best 0.77333 batch-max 0.67917 mean -6.416 uniq 1171 corner 572 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 80 best 0.77333 batch-max 0.74083 mean -4.023 uniq 1194 corner 580 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 81 best 0.77333 batch-max 0.69583 mean -5.008 uniq 1216 corner 588 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 82 best 0.77333 batch-max 0.72583 mean -3.859 uniq 1237 corner 597 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 83 best 0.77333 batch-max 0.74083 mean -4.829 uniq 1259 corner 605 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 84 best 0.77333 batch-max 0.73917 mean -3.671 uniq 1278 corner 613 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+restart
+it 85 best 0.77333 batch-max 0.74083 mean -5.803 uniq 1308 corner 618 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 86 best 0.77333 batch-max 0.64833 mean -5.963 uniq 1338 corner 625 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 87 best 0.77333 batch-max 0.70333 mean -6.658 uniq 1366 corner 629 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 88 best 0.77333 batch-max 0.73917 mean -7.579 uniq 1394 corner 631 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 89 best 0.77333 batch-max 0.73917 mean -3.493 uniq 1423 corner 644 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 90 best 0.77333 batch-max 0.71917 mean -5.629 uniq 1453 corner 652 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 91 best 0.77333 batch-max 0.73917 mean -5.954 uniq 1482 corner 659 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 92 best 0.77333 batch-max 0.74083 mean -5.914 uniq 1508 corner 667 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+restart
+it 93 best 0.77333 batch-max 0.70750 mean -5.386 uniq 1537 corner 674 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 94 best 0.77333 batch-max 0.73917 mean -5.692 uniq 1567 corner 681 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 95 best 0.77333 batch-max 0.73917 mean -5.270 uniq 1590 corner 691 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 96 best 0.77333 batch-max 0.76083 mean -3.375 uniq 1615 corner 705 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 97 best 0.77333 batch-max 0.73917 mean -4.026 uniq 1640 corner 715 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 98 best 0.77333 batch-max 0.71917 mean -4.029 uniq 1663 corner 727 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 99 best 0.77333 batch-max 0.75167 mean -2.759 uniq 1685 corner 740 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 100 best 0.77333 batch-max 0.73917 mean -1.922 uniq 1707 corner 755 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+restart
+it 101 best 0.77333 batch-max 0.69917 mean -7.209 uniq 1736 corner 759 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 102 best 0.77333 batch-max 0.73917 mean -3.493 uniq 1764 corner 771 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 103 best 0.77333 batch-max 0.73000 mean -3.380 uniq 1793 corner 786 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 104 best 0.77333 batch-max 0.73917 mean -3.654 uniq 1820 corner 801 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 105 best 0.77333 batch-max 0.73917 mean -4.440 uniq 1845 corner 809 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 106 best 0.77333 batch-max 0.73917 mean -3.906 uniq 1866 corner 821 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 107 best 0.77333 batch-max 0.73917 mean -3.699 uniq 1887 corner 832 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 108 best 0.77333 batch-max 0.73917 mean -2.877 uniq 1908 corner 848 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+restart
+it 109 best 0.77333 batch-max 0.73000 mean -5.922 uniq 1937 corner 856 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 110 best 0.77333 batch-max 0.73917 mean -5.666 uniq 1965 corner 864 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 111 best 0.77333 batch-max 0.73917 mean -3.592 uniq 1993 corner 876 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 112 best 0.77333 batch-max 0.73917 mean -4.343 uniq 2016 corner 885 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 113 best 0.77333 batch-max 0.73917 mean -4.345 uniq 2038 corner 894 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 114 best 0.77333 batch-max 0.73917 mean -3.636 uniq 2056 corner 906 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 115 best 0.77333 batch-max 0.73917 mean -3.901 uniq 2075 corner 917 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 116 best 0.77333 batch-max 0.73917 mean -3.829 uniq 2092 corner 928 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+restart
+it 117 best 0.77333 batch-max 0.73917 mean -5.658 uniq 2122 corner 936 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 118 best 0.77333 batch-max 0.73917 mean -4.891 uniq 2148 corner 948 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 119 best 0.77333 batch-max 0.73917 mean -3.910 uniq 2177 corner 963 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 120 best 0.77333 batch-max 0.73917 mean -3.007 uniq 2204 corner 979 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 121 best 0.77333 batch-max 0.75167 mean -3.850 uniq 2228 corner 995 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 122 best 0.77333 batch-max 0.73917 mean -3.514 uniq 2251 corner 1007 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 123 best 0.77333 batch-max 0.73917 mean -3.259 uniq 2273 corner 1021 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 124 best 0.77333 batch-max 0.73917 mean -2.673 uniq 2298 corner 1038 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+restart
+it 125 best 0.77333 batch-max 0.67917 mean -0.611 uniq 2303 corner 1040 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 126 best 0.77333 batch-max 0.67917 mean -0.289 uniq 2305 corner 1041 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 127 best 0.77333 batch-max 0.67917 mean 0.679 uniq 2305 corner 1041 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 128 best 0.77333 batch-max 0.67917 mean -0.289 uniq 2306 corner 1041 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 129 best 0.77333 batch-max 0.67917 mean -0.289 uniq 2306 corner 1041 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 130 best 0.77333 batch-max 0.67917 mean -0.289 uniq 2306 corner 1041 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 131 best 0.77333 batch-max 0.67917 mean 0.357 uniq 2306 corner 1041 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 132 best 0.77333 batch-max 0.67917 mean 0.679 uniq 2306 corner 1041 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+restart
+it 133 best 0.77333 batch-max 0.68750 mean -7.242 uniq 2335 corner 1044 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 134 best 0.77333 batch-max 0.73917 mean -6.868 uniq 2361 corner 1049 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 135 best 0.77333 batch-max 0.69000 mean -6.243 uniq 2384 corner 1055 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 136 best 0.77333 batch-max 0.72500 mean -6.990 uniq 2405 corner 1058 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 137 best 0.77333 batch-max 0.74250 mean -3.707 uniq 2426 corner 1066 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 138 best 0.77333 batch-max 0.73000 mean -6.817 uniq 2444 corner 1072 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 139 best 0.77333 batch-max 0.71000 mean -7.132 uniq 2462 corner 1077 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 140 best 0.77333 batch-max 0.73000 mean -5.117 uniq 2479 corner 1083 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+restart
+it 141 best 0.77333 batch-max 0.69917 mean -6.337 uniq 2508 corner 1088 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 142 best 0.77333 batch-max 0.73917 mean -6.100 uniq 2536 corner 1097 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 143 best 0.77333 batch-max 0.73917 mean -4.096 uniq 2564 corner 1109 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 144 best 0.77333 batch-max 0.73917 mean -4.101 uniq 2586 corner 1120 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 145 best 0.77333 batch-max 0.73917 mean -4.669 uniq 2609 corner 1129 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 146 best 0.77333 batch-max 0.69917 mean -4.558 uniq 2629 corner 1137 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 147 best 0.77333 batch-max 0.74083 mean -3.109 uniq 2650 corner 1149 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 148 best 0.77333 batch-max 0.73917 mean -2.557 uniq 2671 corner 1166 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+restart
+it 149 best 0.77333 batch-max 0.67917 mean -0.611 uniq 2677 corner 1169 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 150 best 0.77333 batch-max 0.67917 mean -0.611 uniq 2678 corner 1169 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 151 best 0.77333 batch-max 0.67917 mean 0.034 uniq 2678 corner 1169 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 152 best 0.77333 batch-max 0.67917 mean -0.934 uniq 2679 corner 1169 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 153 best 0.77333 batch-max 0.67917 mean 0.034 uniq 2679 corner 1169 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 154 best 0.77333 batch-max 0.67917 mean 0.357 uniq 2679 corner 1169 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 155 best 0.77333 batch-max 0.67917 mean -0.934 uniq 2680 corner 1169 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 156 best 0.77333 batch-max 0.67917 mean -0.611 uniq 2680 corner 1169 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+restart
+it 157 best 0.77333 batch-max 0.71500 mean -7.208 uniq 2708 corner 1173 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 158 best 0.77333 batch-max 0.67667 mean -6.885 uniq 2735 corner 1178 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 159 best 0.77333 batch-max 0.73917 mean -4.474 uniq 2758 corner 1188 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 160 best 0.77333 batch-max 0.73917 mean -3.368 uniq 2784 corner 1201 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 161 best 0.77333 batch-max 0.73917 mean -3.674 uniq 2808 corner 1215 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 162 best 0.77333 batch-max 0.73917 mean -4.092 uniq 2832 corner 1225 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 163 best 0.77333 batch-max 0.73917 mean -2.790 uniq 2854 corner 1237 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 164 best 0.77333 batch-max 0.73917 mean -1.977 uniq 2875 corner 1254 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+restart
+it 165 best 0.77333 batch-max 0.69000 mean -6.856 uniq 2903 corner 1259 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 166 best 0.77333 batch-max 0.73917 mean -6.862 uniq 2930 corner 1264 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 167 best 0.77333 batch-max 0.73917 mean -6.553 uniq 2954 corner 1270 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 168 best 0.77333 batch-max 0.76083 mean -4.245 uniq 2975 corner 1283 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 169 best 0.77333 batch-max 0.73917 mean -4.230 uniq 3001 corner 1297 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 170 best 0.77333 batch-max 0.73917 mean -4.877 uniq 3024 corner 1307 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 171 best 0.77333 batch-max 0.73917 mean -3.650 uniq 3040 corner 1319 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 172 best 0.77333 batch-max 0.73000 mean -3.418 uniq 3061 corner 1331 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+restart
+it 173 best 0.77333 batch-max 0.63917 mean -0.967 uniq 3065 corner 1332 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 174 best 0.77333 batch-max 0.63917 mean -1.932 uniq 3068 corner 1333 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 175 best 0.77333 batch-max 0.63917 mean -1.610 uniq 3068 corner 1333 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 176 best 0.77333 batch-max 0.65917 mean -0.645 uniq 3070 corner 1334 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 177 best 0.77333 batch-max 0.63917 mean 0.318 uniq 3070 corner 1334 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 178 best 0.77333 batch-max 0.65917 mean -0.003 uniq 3071 corner 1335 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 179 best 0.77333 batch-max 0.63917 mean -0.325 uniq 3071 corner 1335 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 180 best 0.77333 batch-max 0.63917 mean 0.317 uniq 3072 corner 1336 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+restart
+it 181 best 0.77333 batch-max 0.69917 mean -7.176 uniq 3102 corner 1340 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 182 best 0.77333 batch-max 0.69000 mean -5.649 uniq 3129 corner 1348 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 183 best 0.77333 batch-max 0.69000 mean -4.149 uniq 3154 corner 1357 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 184 best 0.77333 batch-max 0.73000 mean -5.580 uniq 3179 corner 1364 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 185 best 0.77333 batch-max 0.69917 mean -4.802 uniq 3201 corner 1369 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 186 best 0.77333 batch-max 0.71167 mean -2.802 uniq 3222 corner 1381 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 187 best 0.77333 batch-max 0.69917 mean -2.824 uniq 3244 corner 1393 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 188 best 0.77333 batch-max 0.73500 mean -2.414 uniq 3262 corner 1404 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+restart
+it 189 best 0.77333 batch-max 0.63917 mean -1.931 uniq 3267 corner 1405 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 190 best 0.77333 batch-max 0.63917 mean -1.610 uniq 3268 corner 1405 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 191 best 0.77333 batch-max 0.63917 mean -0.325 uniq 3269 corner 1405 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 192 best 0.77333 batch-max 0.63917 mean -0.003 uniq 3271 corner 1405 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 193 best 0.77333 batch-max 0.63917 mean -0.646 uniq 3271 corner 1405 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 194 best 0.77333 batch-max 0.63917 mean -0.003 uniq 3272 corner 1405 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 195 best 0.77333 batch-max 0.63917 mean 0.318 uniq 3272 corner 1405 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 196 best 0.77333 batch-max 0.63917 mean 0.318 uniq 3272 corner 1405 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+restart
+it 197 best 0.77333 batch-max 0.67917 mean -0.289 uniq 3276 corner 1406 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 198 best 0.77333 batch-max 0.67917 mean -1.579 uniq 3279 corner 1406 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 199 best 0.77333 batch-max 0.67917 mean -0.289 uniq 3279 corner 1406 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 200 best 0.77333 batch-max 0.67917 mean 0.357 uniq 3279 corner 1406 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 201 best 0.77333 batch-max 0.67917 mean -0.289 uniq 3279 corner 1406 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 202 best 0.77333 batch-max 0.67917 mean 0.034 uniq 3279 corner 1406 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 203 best 0.77333 batch-max 0.67917 mean 0.679 uniq 3279 corner 1406 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 204 best 0.77333 batch-max 0.67917 mean 0.679 uniq 3279 corner 1406 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+restart
+it 205 best 0.77333 batch-max 0.65917 mean -1.595 uniq 3284 corner 1407 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 206 best 0.77333 batch-max 0.65917 mean -0.629 uniq 3285 corner 1407 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 207 best 0.77333 batch-max 0.65917 mean -1.595 uniq 3288 corner 1409 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 208 best 0.77333 batch-max 0.65917 mean -0.307 uniq 3288 corner 1409 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 209 best 0.77333 batch-max 0.65917 mean 0.659 uniq 3288 corner 1409 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 210 best 0.77333 batch-max 0.65917 mean 0.337 uniq 3288 corner 1409 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 211 best 0.77333 batch-max 0.65917 mean 0.015 uniq 3288 corner 1409 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 212 best 0.77333 batch-max 0.65917 mean 0.659 uniq 3288 corner 1409 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+restart
+it 213 best 0.77333 batch-max 0.70083 mean -6.747 uniq 3318 corner 1416 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 214 best 0.77333 batch-max 0.69167 mean -5.034 uniq 3348 corner 1426 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 215 best 0.77333 batch-max 0.73917 mean -6.226 uniq 3377 corner 1433 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 216 best 0.77333 batch-max 0.73917 mean -4.690 uniq 3405 corner 1439 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 217 best 0.77333 batch-max 0.66083 mean -6.212 uniq 3434 corner 1446 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 218 best 0.77333 batch-max 0.73917 mean -2.822 uniq 3463 corner 1462 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 219 best 0.77333 batch-max 0.71417 mean -5.553 uniq 3493 corner 1471 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 220 best 0.77333 batch-max 0.73917 mean -2.890 uniq 3522 corner 1490 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+restart
+it 221 best 0.77333 batch-max 0.73917 mean -6.108 uniq 3550 corner 1494 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 222 best 0.77333 batch-max 0.73917 mean -4.553 uniq 3577 corner 1502 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 223 best 0.77333 batch-max 0.73917 mean -5.121 uniq 3607 corner 1510 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 224 best 0.77333 batch-max 0.71167 mean -4.225 uniq 3631 corner 1520 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 225 best 0.77333 batch-max 0.73917 mean -2.722 uniq 3658 corner 1535 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 226 best 0.77333 batch-max 0.73917 mean -2.710 uniq 3682 corner 1548 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 227 best 0.77333 batch-max 0.76083 mean -1.326 uniq 3708 corner 1569 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 228 best 0.77333 batch-max 0.73917 mean -2.403 uniq 3729 corner 1582 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+restart
+it 229 best 0.77333 batch-max 0.63000 mean -7.065 uniq 3758 corner 1583 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 230 best 0.77333 batch-max 0.72083 mean -7.765 uniq 3781 corner 1586 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 231 best 0.77333 batch-max 0.73000 mean -7.824 uniq 3805 corner 1588 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 232 best 0.77333 batch-max 0.71000 mean -8.062 uniq 3826 corner 1590 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 233 best 0.77333 batch-max 0.69917 mean -6.647 uniq 3851 corner 1594 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 234 best 0.77333 batch-max 0.69917 mean -7.132 uniq 3869 corner 1599 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 235 best 0.77333 batch-max 0.71917 mean -7.831 uniq 3888 corner 1601 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 236 best 0.77333 batch-max -1.33900 mean -7.996 uniq 3900 corner 1601 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+restart
+it 237 best 0.77333 batch-max 0.73917 mean -6.609 uniq 3929 corner 1606 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 238 best 0.77333 batch-max 0.69917 mean -4.900 uniq 3957 corner 1618 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 239 best 0.77333 batch-max 0.70000 mean -5.555 uniq 3985 corner 1627 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+it 240 best 0.77333 batch-max 0.76083 mean -3.668 uniq 4011 corner 1641 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 241 best 0.77333 batch-max 0.73917 mean -3.638 uniq 4036 corner 1655 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 242 best 0.77333 batch-max 0.73917 mean -2.234 uniq 4061 corner 1673 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 3s
+it 243 best 0.77333 batch-max 0.73917 mean -1.007 uniq 4085 corner 1693 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 4s
+it 244 best 0.77333 batch-max 0.70750 mean -3.267 uniq 4101 corner 1703 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 2s
+restart
+it 245 best 0.77333 batch-max 0.67917 mean -1.579 uniq 4107 corner 1705 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 246 best 0.77333 batch-max 0.67917 mean -1.903 uniq 4109 corner 1706 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 1s
+it 247 best 0.77333 batch-max 0.67917 mean -0.289 uniq 4109 corner 1706 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 248 best 0.77333 batch-max 0.67917 mean 0.679 uniq 4109 corner 1706 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
+it 249 best 0.77333 batch-max 0.67917 mean -0.611 uniq 4110 corner 1706 maxlaw 4.000000 maxPmax 1.5000 maxcT 1.000000 maxcT2 1.000000 0s
