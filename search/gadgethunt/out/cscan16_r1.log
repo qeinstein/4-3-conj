@@ -8,3 +8,4 @@ idx 73 edge (3, 13) Pmax 1.400000 (ub 1.400000) 17s
 idx 418 edge (0, 8) Pmax 1.500000 (ub 1.500000) 123s
 idx 418 edge (0, 8) cT 1.000000 (ub 1.000000) 123s
 idx 418 edge (0, 8) cT2 1.000000 (ub 1.000000) 123s
+best {'law2p': 4.0, 'Pmax': 1.5, 'cT': 1.0, 'cT2': 1.0} corner gadgets 8848 11862s

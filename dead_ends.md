@@ -191,3 +191,8 @@ Format: date — experiment — result — why it died.
 - Corner P >= 1.5L: max T = max T2 = L exactly; requires zero fractional length (Lemma A regime).
 - SHARPER EMPIRICAL LAW: 2P+T <= 4 L_rigid + 4 L_narrow + 3.5 L_interior (interior = fractional edges crossing no
   x-value-1 s-t cut); max(2P+T) = 4 - sigma/2 at interior share sigma. Violator needs interior fractional edges paid > 4.
+
+## n0=16 cubic template gadget law scan — COMPLETE (2026-11-27)
+All 41,460 templates in results/templates/t16.txt scanned with search/gadgethunt/cscan.py (3 workers,
+out/cscan16_r{0,1,2}.tsv/.log). Max law2p = 4.0000000 (tight, never above), max Pmax = 1.5, cT = cT2 = 1.0. No law
+violator among n0=16 cubic half-integral template gadgets. Dead end for this class.

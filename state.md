@@ -72,5 +72,7 @@ What is established (all logged in dead_ends.md / map.md):
   the n=10 optimum, the prism plateau, and LADDER arms (tight at 4/3 with fractional length) — never above 4/3.
 - Proved/collected: odd denominators can't reach 4/3; TSP-perfect graphs (excluded prism minor) have gap 1;
   path-TSP gap > 3/2 with cheap closure would imply a TSP counterexample (open in [1.5,1.5273]).
-Running: search/gadgethunt/cscan.py on remaining n0=16 templates (out/cscan16_r*.log).
+n0=16 template gadget law scan COMPLETE (search/gadgethunt/cscan.py, all 41,460 templates, out/cscan16_r*.tsv):
+  max law2p = 4.0 exactly, max Pmax = 1.5, no violation, no errors.
+Running: nothing (all jobs stopped 2026-11-27 for handover to another agent).
 Open leads: theta != 1/2 Boyd–Carr gadgets at m>=16; non-cubic interiors m>=17; prove/break the 3.5-interior law.
