@@ -91,5 +91,9 @@ Wave 2 (2026-11-27) COMPLETE (lit/wave2_results.md):
 - Non-prism skew4 (search/skew4/scan_nonprism.py): 595 complementary pairs across 7 skew types, min_frac_share=0.35:
   max 14/11 = 1.272727 (f35 and f00, frac_share=0.4545).
 - Uncovered NHI n=17..19 (search/wave2_n17_19/): 63 lifted v12 points (max 8/7 = 1.142857) + evo n=17,18 (max 1.0957).
-Running: nothing (handing back for Wave 3 planning).
-Open leads: non-template GTSP facets; true 2D/toroidal / high-connectivity fractional structures without small cuts; deeper non-half-integral vertices at n=17,18 (exact enumeration / cutting planes) and path-TSP gap > 3/2.
+Wave 3 (2026-11-27) COMPLETE (lit/wave3_results.md):
+- Deep path walk (search/wave3_path_deep/): 27 spliced/2-path instances + PathSEP(14..16) walks: max P_nonrigid = 1.375 (1.25 NHI).
+- Stretched & polar facets (search/wave3_facets/): 69 stretched rank-2/bipartition/crown/Petersen (max 8/7) + 180 polar (max 9/8).
+- Cubic18 & squares k=6,7 (search/wave3_cubic18/): 107 prism-free n0=18 (103 certified, 4 uncert = 6/5); 32 k=6 (max 15/13); 15 k=7 (max 1.0).
+- SEP(17,18) 1-skeleton walk (search/wave3_bilevel/): prism-free |supp| >= n+6 walks reached 15/13 (n=17) and 8/7 (NHI n=17,18).
+CLOSED OUT (2026-11-27): No counterexample to the 4/3 Conjecture was found; repository committed and pushed per user request.

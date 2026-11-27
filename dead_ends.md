@@ -236,3 +236,13 @@ violator among n0=16 cubic half-integral template gadgets. Dead end for this cla
   hidden-prism filtering and min_frac_share=0.35: max 14/11 = 1.272727 (f35 and f00, frac_share=0.4545).
 - Uncovered general NHI n=17..19 (search/wave2_n17_19/): 63 lifted prism-free v12 points (lcm=3..6, max 8/7 = 1.142857)
   + anti-prism evo at n=17,18 (best_clean 1.0957 / 1.0547).
+
+## 2026-11-27 — Wave 3 & Close-out: Deep Path Walk, Stretched Facets, Cubic18/Squares, & SEP(17,18) Walk (lit/wave3_results.md)
+- Deep non-rigid s-t path walk (search/wave3_path_deep/): 27 spliced/2-path prism configs + PathSEP(14,15,16) walks:
+  max P_nonrigid = 1.375 (2-path prism n=16); diamond jumping chains = 1.000; best NHI P_nonrigid = 1.2500.
+- Path-stretched rank-2 & polar facets (search/wave3_facets/): 69 stretched ladders/3h/C6/crowns/Petersen (max 8/7 = 1.142857,
+  stretching dilutes) + 180 polar base/subdivided NHI metrics (n=10..19, max 9/8 = 1.125000).
+- Uncovered prism-free cubic18 & k=6,7 squares (search/wave3_cubic18/): 107 prism-free n0=18 templates across {1/2,1/3,1/4}
+  (103/107 certified by clean_cert; all 4 uncertified = 1.200000); 32 k=6 squares <= 15/13 = 1.153846; 15 k=7 <= 1.0000.
+- SEP(17,18) 1-skeleton walk (search/wave3_bilevel/): prism-free |supp| >= n+6 walk reached 15/13 = 1.153846 (n=17) and
+  8/7 = 1.142857 (NHI n=17,18). Experiment closed out with no counterexample found.

@@ -103,3 +103,6 @@ Our liftings and their seed conditions:
   hubs (v8..v12, t12, t14); exact directional derivatives at 39 4/3-tight instances all <= 4/3 (6-prism = 1.0);
   path-LP jumping narrow-cut chains & CEM (up to 10 narrow cuts, 6 jumps) stay <= 4L on 2P+T / 2P+T2 and <= 1.25L
   non-rigid P; non-prism skew 4-port gluing at frac_share >= 0.35 caps at 14/11.
+- Wave 3 constraints (lit/wave3_results.md): non-rigid s-t PathSEP(14..16) walks & spliced jumping chains cap at 1.375
+  (1.25 NHI); path-stretching rank-2 ladders/bipartitions/crowns dilutes strength (<= 8/7); 103/107 prism-free n0=18
+  cubic templates certify <= 4/3 (4 uncert all 6/5); k=6 squares <= 15/13; prism-free SEP(17,18) walks <= 15/13.
