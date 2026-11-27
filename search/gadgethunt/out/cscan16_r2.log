@@ -5,3 +5,6 @@ idx 5 edge (4, 13) Pmax 1.250000 (ub 1.250000) 1s
 idx 14 edge (2, 13) Pmax 1.333333 (ub 1.333333) 3s
 idx 20 edge (5, 14) Pmax 1.375000 (ub 1.375000) 5s
 idx 71 edge (6, 15) Pmax 1.416667 (ub 1.416667) 17s
+idx 419 edge (0, 8) Pmax 1.500000 (ub 1.500000) 127s
+idx 419 edge (0, 8) cT 1.000000 (ub 1.000000) 127s
+idx 419 edge (0, 8) cT2 1.000000 (ub 1.000000) 127s
