@@ -1,0 +1,8 @@
+Loaded 259425 skew pieces
+[NEW BEST] 1/4/1/4/3/4/3/4 [10, 64, 'z', 9] + [10, 64, 'z', 9] perm=[0, 1, 2, 3] lb=1.217391 (ub 1.217391) (3.5s)
+[NEW BEST] 1/4/1/4/3/4/3/4 [10, 64, 'z', 9] + [10, 64, 'z', 9] perm=[1, 0, 2, 3] lb=1.217391 (ub 1.217391) (6.2s)
+[NEW BEST] 1/4/1/4/3/4/3/4 [10, 64, 'z', 9] + [10, 328, 'z', 9] perm=[0, 1, 2, 3] lb=1.217391 (ub 1.217391) (51.6s)
+[NEW BEST] 1/4/1/4/3/4/3/4 [10, 64, 'S', 7] + [10, 328, 'z', 9] perm=[1, 0, 3, 2] lb=1.217391 (ub 1.217391) (95.4s)
+ptype 1/4/1/4/3/4/3/4       : count= 9165 pairs=  80 perms=4 pt_best=1.217391 (412.2s)
+Time budget reached for scan_glue, stopping cleanly.
+scan_glue DONE total_glued=320 best_gap=1.217391 (412.2s)

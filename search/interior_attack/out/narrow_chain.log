@@ -1,0 +1,27 @@
+chain34_k2_A     n=14 m=24 c=11 int_cap=11.000 | law2p=4.000000 Pmax=1.085714 int30=3.723077 int_all=3.086154
+chain34_k2_B     n=14 m=20 c= 7 int_cap=7.000 | law2p=4.000000 Pmax=1.500000 int30=3.723077 int_all=3.086154
+chain34_k2_AB    n=14 m=22 c= 9 int_cap=9.000 | law2p=4.000000 Pmax=1.500000 int30=3.723077 int_all=3.086154
+skip chain34_k3_A (c=15 too large)
+chain34_k3_B     n=18 m=26 c= 9 int_cap=9.000 | law2p=4.000000 Pmax=1.500000 int30=3.733333 int_all=3.120000
+chain34_k3_AB    n=18 m=30 c=13 int_cap=13.000 | law2p=4.000000 Pmax=1.500000 int30=3.733333 int_all=3.120000
+skip chain34_k4_A (c=19 too large)
+chain34_k4_B     n=22 m=32 c=11 int_cap=11.000 | law2p=4.000000 Pmax=1.500000 int30=3.739130 int_all=3.139130
+skip chain34_k4_AB (c=15 too large)
+skip chain34_k5_A (c=23 too large)
+chain34_k5_B     n=26 m=38 c=13 int_cap=13.000 | law2p=4.000000 Pmax=1.500000 int30=3.742857 int_all=3.151429
+skip chain34_k5_AB (c=19 too large)
+chain53_k2       n=16 m=27 c=12 int_cap=9.000 | law2p=4.000000 Pmax=1.058824 int30=3.700000 int_all=3.010000
+skip chain53_k3 (c=15 too large)
+skip chain53_k4 (c=18 too large)
+skip chain53_k5 (c=21 too large)
+chain43_k2       n=14 m=20 c= 7 int_cap=9.000 | law2p=4.000000 Pmax=1.500000 int30=3.700000 int_all=3.010000
+chain43_k3       n=18 m=26 c= 9 int_cap=11.000 | law2p=4.000000 Pmax=1.500000 int30=3.700000 int_all=3.010000
+chain43_k4       n=22 m=32 c=11 int_cap=15.000 | law2p=4.000000 Pmax=1.500000 int30=3.700000 int_all=3.010000
+chain43_k5       n=26 m=38 c=13 int_cap=17.000 | law2p=4.000000 Pmax=1.500000 int30=3.700000 int_all=3.010000
+
+Diagnostic: found 14 t14 gadgets hitting >= 3.849 at share=0.3 (209.3s)
+  t14 #69 (0, 6): obj=3.880000 P=1.24000 T=1.40000 T2=0.00000 shares(R=0.240, N=0.460, I=0.300)
+  t14 #15 (3, 12): obj=3.850000 P=1.22500 T=1.40000 T2=0.00000 shares(R=0.450, N=0.250, I=0.300)
+  t14 #70 (0, 6): obj=3.850000 P=1.22500 T=1.40000 T2=0.00000 shares(R=0.450, N=0.250, I=0.300)
+  t14 #132 (5, 13): obj=3.850000 P=1.28333 T=1.28333 T2=0.00000 shares(R=0.700, N=0.000, I=0.300)
+  t14 #71 (0, 6): obj=3.850000 P=1.22500 T=1.40000 T2=0.00000 shares(R=0.450, N=0.250, I=0.300)

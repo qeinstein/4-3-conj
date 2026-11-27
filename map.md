@@ -92,4 +92,10 @@ Our liftings and their seed conditions:
 - 4-terminal children (tight cut of four 1/2-edges) in any 4-regular parent (JKW degree-cut regime):
   per-child options pair-pass r L + b, detour/double m L + 2b  ->  ratio (2r-m)/(1+r-m) > 4/3  <=>  2r + m > 4,
   r = cheapest of the 6 terminal-pair Hamiltonian passes, m = min(closed detour, double pass, multi-terminal covers).
-  UNTESTED: seed = a 4-terminal child with 2r + m > 4.
+  CHECKED (lit/four_terminal.md): 380 children from n<=11 all satisfy 2r + m <= 3.25 < 4; composites <= 13/11.
+- Skew-port 4-terminal gluing (non-half-integral, lit/skew4.md): 259,425 skew pieces extracted from n=8..12;
+  exact gluing across priority even-denom types <= 4/3 (4/3 hits collapse to Lemma A hidden prisms).
+- Interior fractional length (lit/interior_and_facets.md): the empirical 3.5-interior slope is FALSE; a k-rung
+  zero-length-rung parallel ladder (seeded by t14 #69 (0,6)) achieves exact interior slope 4 - 2/k -> 4.0 while
+  satisfying 2P + T <= 4L. Half-integral path-LP gadgets have only integer cuts; non-half-integral narrow-cut chains
+  (cuts 4/3, 3/2, 5/3) and sampled v12/hi13/hi14 gadgets still obey 2P + T <= 4L and P <= 1.5L.

@@ -1,0 +1,19 @@
+[cal] crown_k2_n8 : opt=22.000000 sep=20.000000 ratio=1.1000000 expected=1.1000000
+[cal] 3path_n9    : opt=7.000000 sep=6.000000 ratio=1.1666667 expected=1.1666667
+[cal] 3path_n15   : opt=5.500000 sep=4.500000 ratio=1.2222222 expected=1.2222222
+binest_3x3x2_uniform     n=18 opt=10.0000 sep=10.0000 ratio=1.0000000 (0.4s)
+binest_3x3x2_skew        n=18 opt=14.0000 sep=14.0000 ratio=1.0000000 (0.8s)
+binest_3x3x2_with_teeth  n=18 opt=34.0000 sep=34.0000 ratio=1.0000000 (1.0s)
+binest_4x3x2_uniform     n=24 opt=12.0000 sep=12.0000 ratio=1.0000000 (1.1s)
+binest_4x3x2_skew        n=24 opt=20.0000 sep=20.0000 ratio=1.0000000 (1.3s)
+binest_4x3x2_with_teeth  n=24 opt=42.0000 sep=42.0000 ratio=1.0000000 (1.4s)
+binest_3x3x3_uniform     n=27 opt=10.0000 sep=10.0000 ratio=1.0000000 (1.6s)
+binest_3x3x3_skew        n=27 opt=14.0000 sep=14.0000 ratio=1.0000000 (2.0s)
+binest_3x3x3_with_teeth  n=27 opt=34.0000 sep=34.0000 ratio=1.0000000 (3.6s)
+bip_K4_nondeg_18         n=18 opt=28.0000 sep=24.0000 ratio=1.1666667 (4.8s)
+gdp_K4_deg_lad_18        n=18 opt=34.0000 sep=32.0000 ratio=1.0625000 (5.1s)
+bip_prism_deg_18         n=18 opt=60.0000 sep=54.0000 ratio=1.1111111 (5.3s)
+path3_cross3_18          n=18 opt=11.6000 sep=11.2000 ratio=1.0357143 (5.7s)
+path3_halfcross_18       n=18 opt=8.6000 sep=8.2000 ratio=1.0487805 (6.2s)
+opt_cut_n15: init=1.2222222 best=1.2222222 (12.1s)
+opt_cut_n18: init=1.2380952 best=1.2380952 (21.0s)

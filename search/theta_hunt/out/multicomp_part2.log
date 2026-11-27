@@ -1,0 +1,10 @@
+th1/4_p2_rnd  : feas=20/20 uncert=10 best_lb=1.120000 best_ub=1.120000 (93.1s)
+th1/4_p3_cyc  : feas=8/8 uncert=0 best_lb=1.083333 best_ub=2.000000 (169.5s)
+th1/4_p3_rnd  : feas=8/8 uncert=0 best_lb=1.041667 best_ub=2.000000 (237.1s)
+th1/4_p4_rnd  : feas=3/4 uncert=0 best_lb=1.000000 best_ub=4.000000 (257.6s)
+hyb_tri_6_6   : feas=6/20 uncert=2 best_lb=1.333333 best_ub=1.333333 (264.0s)
+hyb_tri_8_8   : feas=7/10 uncert=0 best_lb=1.333333 best_ub=1.333333 (298.2s)
+hyb_sq_8_8    : feas=2/6 uncert=0 best_lb=1.000000 best_ub=1.394789 (314.3s)
+hyb_tri_12    : feas=7/20 uncert=1 best_lb=1.333333 best_ub=1.333333 (317.8s)
+multicomp DONE best_lb=1.333333 in 317.8s
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();

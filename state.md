@@ -74,5 +74,14 @@ What is established (all logged in dead_ends.md / map.md):
   path-TSP gap > 3/2 with cheap closure would imply a TSP counterexample (open in [1.5,1.5273]).
 n0=16 template gadget law scan COMPLETE (search/gadgethunt/cscan.py, all 41,460 templates, out/cscan16_r*.tsv):
   max law2p = 4.0 exactly, max Pmax = 1.5, no violation, no errors.
-Running: nothing (all jobs stopped 2026-11-27 for handover to another agent).
-Open leads: theta != 1/2 Boyd–Carr gadgets at m>=16; non-cubic interiors m>=17; prove/break the 3.5-interior law.
+Wave 1 (2026-11-27) COMPLETE:
+- theta_hunt (lit/theta_hunt.md): t12/sq4/sq5/t14_u complete, t14_h (step=4) complete, t16_q4_disc (idx 0..10700),
+  multicomp p=2..4 (theta=1/3,1/4) + hybrids: max 4/3 (all 4/3 hits Lemma A equality).
+- skew4 (lit/skew4.md): 259,425 skew pieces (n=8..12); poracle4.c+glue4.py validated (diff<=1.65e-13); priority skew
+  types tested: max 4/3 (all 4/3 hits Lemma A hidden prisms inside one side).
+- interior_attack (lit/interior_and_facets.md): 3.5-interior law DISPROVED by t14 #69 (0,6) (slope 3.6) -> k-rung
+  parallel ladder gives 4 - 2/k -> 4.0 (still law2p<=4). Narrow-cut chains + v12 (800 of 21,545) + hi13/14 non-cubic
+  (400 each): max law2p = 4.0, Pmax = 1.5.
+- facets & jkw_core (lit/interior_and_facets.md): binested/GDP/cut-metric ascent <= 26/21; 25 4-reg cores lb <= 1.00.
+Running: nothing (handing back for Wave 2 planning).
+Open leads: path-TSP > 3/2 gadget; non-template GTSP facets; multi-piece/non-local D_A cap D_B = empty without hidden prisms; genuine coexistence of positive fractional length + parity tightness.

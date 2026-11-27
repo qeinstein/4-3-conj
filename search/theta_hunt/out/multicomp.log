@@ -1,0 +1,3 @@
+th1/3_p3_cyc  : feas=20/20 uncert=0 best_lb=0.000000 best_ub=0.000000 (0.2s)
+th1/3_p3_rnd  : feas=30/30 uncert=23 best_lb=1.173913 best_ub=1.173913 (564.4s)
+th1/3_p4_k4   : feas=25/25 uncert=0 best_lb=1.074055 best_ub=1.459948 (997.6s)

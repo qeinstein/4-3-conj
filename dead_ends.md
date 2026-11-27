@@ -196,3 +196,31 @@ Format: date — experiment — result — why it died.
 All 41,460 templates in results/templates/t16.txt scanned with search/gadgethunt/cscan.py (3 workers,
 out/cscan16_r{0,1,2}.tsv/.log). Max law2p = 4.0000000 (tight, never above), max Pmax = 1.5, cT = cT2 = 1.0. No law
 violator among n0=16 cubic half-integral template gadgets. Dead end for this class.
+
+## 2026-11-27 — Non-half-integral theta-cyclic & heterogeneous-theta templates (lit/theta_hunt.md, search/theta_hunt/)
+- Generalized clean-1/3 certificate validated against engine/clean_cert.py (50 t12 templates) and ideation_1.md §0.2 counts.
+- Exhaustive uniform+heterogeneous theta scans: t12 (1183 feas, 41 uncert, max 4/3), sq4 (435 feas, 2 uncert, max 6/5),
+  sq5 (6189 feas, 10 uncert, max 5/4); t14 uniform {1/3,1/4} full (3919 feas, 127 uncert, max 7/6), t14 hetero step=4
+  (840 feas, 38 uncert, max 4/3); t16 theta=1/4 disconnected 8+8 partial (idx 0..10700, 115 uncert rows, max 8/7).
+- Explicit multi-component theta=1/3, 1/4 (p=2..4, n0=16..32) and hybrid triangle/square + 6/8/12-cycle grafts: max 4/3.
+- Every 4/3 hit collapses to Lemma A equality (three x=1 arms at 1/3, zero length on all fractional edges). Dead.
+
+## 2026-11-27 — Skew-port 4-cut gluing n=8..12 (lit/skew4.md, search/skew4/)
+- Extracted 259,425 distinct non-(1/2)^4 4-terminal pieces from vertices8..12.txt.
+- Exact rigid-arm 4-port gluing engine poracle4.c + glue4.py validated vs rigid.Template.gap() (diff <= 1.65e-13).
+- Tested top-pressure pairs across priority skew types: 1/4/1/4/3/4/3/4 (320 runs, max 28/23), 1/4/1/2/1/2/3/4 (max 4/3),
+  1/4/1/4/1/2/1 (max 4/3), 1/3/1/2/1/2/2/3 (max 14/11), 1/6/1/2/1/2/5/6 (max 5/4), 1/6/{1/3/1/2/1, 1/6/2/3/1, 1/3/2/3/5/6} (max 6/5).
+- Both 4/3 hits inspected ([9,36]+[10,118] and [11,4578]+[12,12874]) collapse to Lemma A hidden prisms inside one piece.
+
+## 2026-11-27 — 3.5-interior law disproved + non-half-integral/non-cubic 2-terminal gadgets (lit/interior_and_facets.md)
+- Empirical 3.5-interior law BROKEN by t14 #69 (0,6) (int_slope = 3.600) and generalized to k-rung parallel ladder
+  with exact int_slope = 4 - 2/k -> 4.0 (verified k=4..7: 3.5, 3.6, 3.6667, 3.7143; still satisfies 2P+T <= 4L).
+- Proved: half-integral path-LP points have only integer cuts (narrow cuts 1 < x(delta(S)) < 2 require non-half-integrality).
+- Explicit 3/4-, (2/3,2/3,1/3)-, and 2/3-rail narrow-cut chains (k=2..5, n=14..26): all max law2p = 4.0, Pmax <= 1.5.
+- Non-half-integral v12 (800 strided of 21,545 primitive even-denom, 4,232 gadgets) & non-cubic hi13/hi14 (400 each,
+  4,595 gadgets): max law2p = 4.0, max Pmax = 1.5.
+
+## 2026-11-27 — Binested / multi-handle GDP facet strengths & JKW 4-regular cores (lit/interior_and_facets.md)
+- Exact metric closure + TT evaluation (calibrated to 11/10, 7/6, 11/9): binested 3x3x2..3x3x3 all 1.0; K4 bipartition 7/6;
+  prism degenerate bipartition 10/9; K4 ladder GDP 17/16; cut-metric ascent from 3-path stayed at 11/9 (n=15) and 26/21 (n=18).
+- 25 JKW 4-regular x=1/2 cores (n=15..30, circulants, random 4EC, L(Petersen), L(J5), C5xC4, C5xC5): all lb <= 1.0000.
