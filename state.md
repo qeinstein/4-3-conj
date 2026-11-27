@@ -58,3 +58,19 @@ Next steps, in priority order:
 3. Use the clean-1/3 certificate (lit/ideation_1.md §0.2) to filter n0=16/18 templates (theta in {1/2,1/3,2/5}).
 4. Port galg to C for 6-terminal hubs (thick prism, 4-port gluing C3 from ideation_1.md).
 Nothing has exceeded 4/3. No candidate has gone through the gate.
+
+## STATUS SUMMARY (2026-11-27) — read this first
+No counterexample. No candidate has exceeded 4/3; the exact gate has never been triggered by a real candidate.
+What is established (all logged in dead_ends.md / map.md):
+- Exhaustive exact: rigid-limit (all path stretchings) of every SEP vertex n<=11; n=12 excess-7 partial; all cubic
+  half-integral rigid templates n0<=16; square points k<=5; max is EXACTLY 4/3, attained only by prism-type structures.
+- Composition laws (2P+T2<=4L, 2P+T<=4L, hub law, 4-terminal law 2r+m<=4) hold on ~104k+ gadgets exactly; all
+  compositions of law-abiding pieces provably stay <= 4/3; a counterexample needs a PRIMITIVE law violator.
+- Sharpest empirical law: 2P+T <= 4 L_rigid + 4 L_narrow + 3.5 L_interior (gadget hunt). Violator needs interior
+  fractional edges paid > 4 per unit LP.
+- Model-free discovery (forward CEM over metrics, reverse CEM over LP vertices, shaped by fractional share) rediscovered
+  the n=10 optimum, the prism plateau, and LADDER arms (tight at 4/3 with fractional length) — never above 4/3.
+- Proved/collected: odd denominators can't reach 4/3; TSP-perfect graphs (excluded prism minor) have gap 1;
+  path-TSP gap > 3/2 with cheap closure would imply a TSP counterexample (open in [1.5,1.5273]).
+Running: search/gadgethunt/cscan.py on remaining n0=16 templates (out/cscan16_r*.log).
+Open leads: theta != 1/2 Boyd–Carr gadgets at m>=16; non-cubic interiors m>=17; prove/break the 3.5-interior law.

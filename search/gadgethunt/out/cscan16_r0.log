@@ -1,0 +1,6 @@
+idx 0 edge (0, 8) law2p 4.000000 (ub 4.000000) 0s
+idx 0 edge (0, 8) Pmax 1.200000 (ub 1.200000) 0s
+idx 0 edge (2, 14) Pmax 1.250000 (ub 1.250000) 0s
+idx 12 edge (2, 13) Pmax 1.333333 (ub 1.333333) 3s
+idx 18 edge (6, 14) Pmax 1.375000 (ub 1.375000) 5s
+idx 72 edge (4, 14) Pmax 1.400000 (ub 1.400000) 18s
