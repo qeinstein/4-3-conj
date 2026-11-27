@@ -179,3 +179,8 @@ Format: date — experiment — result — why it died.
 - Hubs without Hamiltonian port paths (Petersen-v, Coxeter-v): corridor limit exactly 4/3 with zero hub length;
   share s gives 4/3 - s/6 (same as 7-cycle hub). Any half-integral triangle-port hub averages exactly 4/3 of hub LP.
 - Absurd-B update: Boyd-Carr square gadgets k=4 COMPLETE (all 85 SEP classes, rigid arms): max 2P+T2 = 2P+T = 4 exactly.
+
+## 2026-11-27 — Law tests completed (rigid arms) + gadget hunt (search/gadgethunt/)
+- Absurd-B rigid law scans n=10 (all 461 vertex records): max 2P+T2 = 2P+T = 4 exactly.
+- Gadget hunt: scan of all n=11 gadgets: law2, law2p max 4.0. Targeted/learned searches m=12 (301 primitive gadgets),
+  m=14 (2972 primitive): laws max 4.0; best P/L with T >= L = 1.5 exactly (antipodal-cycle corner; never beyond).
